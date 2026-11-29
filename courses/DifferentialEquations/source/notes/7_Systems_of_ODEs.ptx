@@ -1,0 +1,24 @@
+<section xml:id="diffeq-notes-7-3" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title> Existence \amp Uniqueness </title>
+
+    <objectives>
+        <introduction>
+            <p>
+                Students will be able to...
+            </p>
+        </introduction>
+        <ol>
+            <li><p> Compute eigenvalues of a matrix. </p></li>
+        </ol>
+    </objectives>
+
+    <theorem xml:id="thm-ivp-uniqueness">
+        <statement>
+            <p>
+                Suppose <m>\bf{A}(t)</m> and <m>\bf{F}(t)</m> are matrices of continuous functions on a common interval <m>I</m> that contains the point <m>t=t_0</m>. There exists a unique solution to the IVP <md> \bf{X}' = \bf{A}(t) \bf{X} + \bf{F}(t); \ \bf{X}(t_0) = \bf{X}_0 </md> 
+            </p>
+        </statement>
+    </theorem>
+    
+
+</section>

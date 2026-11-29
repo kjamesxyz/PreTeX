@@ -39,6 +39,7 @@
             <xi:include href="./activities/16_activity_series_solns.ptx"/>
 
             <xi:include href="./activities/17_activity_eigenvalues.ptx"/>
+            <xi:include href="./activities/18_activity_solving_systems.ptx"/>
         </chapter>
 
         <chapter xml:id="diffeq-hw">
@@ -55,6 +56,7 @@
 
             <xi:include href="./homework/8_homework.ptx" />
             <xi:include href="./homework/9_homework.ptx" />
+            <xi:include href="./homework/10_homework.ptx" />
         </chapter>
 
     </book>

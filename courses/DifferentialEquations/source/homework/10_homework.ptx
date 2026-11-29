@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="diffeq-hw10">
+    <title>📝 Homework 10 </title>
+    <introduction>
+        <p>
+            <alert>Instructions:</alert> This assignment is due <alert>Wednesday, December 9</alert>. Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to.
+        </p>
+
+        <p> 
+            <alert>Practice Problems:</alert> For additional practice with this material, please give the following problems from the course tetxbook a try. 
+            <ol> 
+                <li><p> Problems 1-25 (odds) in Exercises 8.1 (pg. 310-311)</p></li>
+                <li><p> Problems 1-13, 19-45 (odds) in Exercises 8.2 (pg. 325-326)</p></li>
+                <li><p> Problems 1-9, 11-33 (odds) in Exercises 8.2 (pg. 332-333)</p></li>
+            </ol> 
+        </p>
+    </introduction>
+
+    <exercise workspace="5in">
+        <statement>
+            <p>
+                Use variation of parameters to solve the system 
+                <md>
+                    <mrow> \deriv{x_1}{t} \amp 2x_1 - x_2</mrow>
+                    <mrow> \deriv{x_2}{t} \amp 3x_1 - 2x_2 + 4t</mrow>
+                </md>
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="1in">
+        <statement>
+            <p>
+                After medication is injected into the bloodstream, it is circulated to various tissues that absorb the medication. Let <m>B(t)</m> denote the amount of medication in the bloodstream at time <m>t</m> and let <m>T(t)</m> denote the amount of medication in the tissue. Assume that 
+                <ol>
+                    <li>
+                        <p>
+                            Medication is absorbed by the tissue at a rate proportional to the amount of medication in the bloodstream. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            The medication is consumed by the tissue at a rate proportional to the amount of medication there. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            An initial dose is administered to the bloodstream, but no further doses are given.
+                        </p>
+                    </li>
+                </ol>
+                Write, <alert>but do NOT solve</alert> a first-order IVP for <m>B</m> and <m>T</m>. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Find all equilibria for the system you described in problem 2. Sketch a <m>(T,B)</m> phase portrait on the axes below and use it to classify your equilibria. Your phase portrait should include your equilibria and an example trajectory in each region of phase space. 
+            </p>
+            <image width="50%" source="images/blankaxes.jpg">
+                <shortdescription>A blank set of B/T axes.</shortdescription>
+            </image>
+        </statement>
+    </exercise>
+    
+
+</worksheet>

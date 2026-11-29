@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="diffeq-act-18" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>🏫 Activity 18 - Solving Systems of ODEs </title>
+    
+    <introduction>
+        <p>
+        This activity is due at the beginning of class on <alert>Monday, November 30</alert>. Please write all solutions on this sheet. If you need additional space, you may attach additional work to this sheet, but please clearly label your work with its corresponding problem. 
+        </p>
+    </introduction>
+
+    
+
+    <exercise workspace="0.5in">
+        <statement>
+            <p>
+                Write the following system of equations without the use of matrices. 
+                <md>
+                    \bf{\dot{X}} = \begin{bmatrix} 7 &amp; 5 &amp; -9 \\ 4 &amp; 1 &amp; 1 \\ 0 &amp; -2 &amp; 3 \end{bmatrix}\bf{X} + \begin{bmatrix} 0 \\ 2 \\ 1 \end{bmatrix} e^{5t} - \begin{bmatrix} 8 \\ 0 \\ 3 \end{bmatrix} t.
+                </md>
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="3in">
+        <statement>
+            <p>
+                Solve the IVP <md> \begin{cases} u'(t) \amp= 6u - v \\ v'(t) \amp= 5u + 4v \\ u(0) \amp= -2 \\ v(0) \amp= 8 \end{cases} </md>
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="5in">
+        <statement>
+            <p>
+                Use variation of parameters to solve the system of equations <md> \bf{X}'= \begin{bmatrix} -1 &amp; 5 \\ -1 &amp; 1 \end{bmatrix}\bf{X} + \begin{bmatrix} \sin(t) \\ -2\cos(t) \end{bmatrix} </md>
+            </p>
+        </statement>
+    </exercise>
+
+
+</worksheet>
