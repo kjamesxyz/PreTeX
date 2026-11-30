@@ -33,7 +33,7 @@
     <exercise workspace="5in">
         <statement>
             <p>
-                Use variation of parameters to solve the system of equations <md> \bf{X}'= \begin{bmatrix} -1 &amp; 5 \\ -1 &amp; 1 \end{bmatrix}\bf{X} + \begin{bmatrix} \sin(t) \\ -2\cos(t) \end{bmatrix} </md>
+                Use variation of parameters to solve the system of equations <md> \bf{X}'= \begin{bmatrix} 0 &amp; 0 &amp; 5 \\ 0 &amp; 5 &amp; 0 \\ 5 &amp; 0 &amp; 0 \end{bmatrix}\bf{X} + \begin{bmatrix} 5 \\ -10 \\ 40 \end{bmatrix} </md>
             </p>
         </statement>
     </exercise>

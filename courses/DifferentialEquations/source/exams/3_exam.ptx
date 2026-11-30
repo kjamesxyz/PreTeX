@@ -56,7 +56,7 @@
 
         <hint>
             <p>
-                <m> \int \cos(ax)\sin(t-x) \, dx = \frac{1}{2} \left( \frac{\cos(t + (a+1)x)}{a+1} - \frac{\cos(t+(a-1)x)}{a-1}\right) + C </m>
+                <m> \int \cos(ax)\sin(t-x) \, dx = \frac{1}{2} \left( \frac{\cos(t + (a-1)x)}{a+1} - \frac{\cos(t+(a-1)x)}{a-1}\right) + C </m>
             </p>
         </hint>
     </exercise>
@@ -64,7 +64,7 @@
     <exercise workspace="5in">
         <statement>
             <p>
-                [28 points] Find a power series solution centered at <m>x=0</m> to the ODE <md> (x-3)y' + 2y=0.</md> 
+                [28 points] Find a power series solution centered at <m>x=0</m> to the ODE <md> (x-3)y' + 2y=0.</md> Write the first four nonzero terms of the solution.
             </p>
         </statement>
     </exercise>

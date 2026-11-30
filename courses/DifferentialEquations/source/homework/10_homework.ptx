@@ -50,19 +50,8 @@
                         </p>
                     </li>
                 </ol>
-                Write, <alert>but do NOT solve</alert> a first-order IVP for <m>B</m> and <m>T</m>. 
+                Write and solve a first-order IVP for <m>B</m> and <m>T</m>. 
             </p>
-        </statement>
-    </exercise>
-
-    <exercise>
-        <statement>
-            <p>
-                Find all equilibria for the system you described in problem 2. Sketch a <m>(T,B)</m> phase portrait on the axes below and use it to classify your equilibria. Your phase portrait should include your equilibria and an example trajectory in each region of phase space. 
-            </p>
-            <image width="50%" source="images/blankaxes.jpg">
-                <shortdescription>A blank set of B/T axes.</shortdescription>
-            </image>
         </statement>
     </exercise>
     
