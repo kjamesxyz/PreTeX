@@ -22,8 +22,8 @@
             <p>
                 Use variation of parameters to solve the system 
                 <md>
-                    <mrow> \deriv{x_1}{t} \amp 2x_1 - x_2</mrow>
-                    <mrow> \deriv{x_2}{t} \amp 3x_1 - 2x_2 + 4t</mrow>
+                    <mrow> \deriv{x_1}{t} \amp= 2x_1 - x_2</mrow>
+                    <mrow> \deriv{x_2}{t} \amp= 3x_1 - 2x_2 + 4t</mrow>
                 </md>
             </p>
         </statement>

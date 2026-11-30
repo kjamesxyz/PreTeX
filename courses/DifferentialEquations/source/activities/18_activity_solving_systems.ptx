@@ -25,7 +25,7 @@
     <exercise workspace="3in">
         <statement>
             <p>
-                Solve the IVP <md> \begin{cases} u'(t) \amp= 6u - v \\ v'(t) \amp= 5u + 4v \\ u(0) \amp= -2 \\ v(0) \amp= 8 \end{cases} </md>
+                Solve the IVP <md> \begin{cases} u'(t) &amp;= 6u - v \\ v'(t) &amp;= 5u + 4v \\ u(0) \amp= -2 \\ v(0) \amp= 8 \end{cases} </md>
             </p>
         </statement>
     </exercise>
