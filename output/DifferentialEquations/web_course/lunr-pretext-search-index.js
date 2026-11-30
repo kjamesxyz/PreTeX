@@ -1087,7 +1087,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "📝 Homework 10",
-  "body": " 📝 Homework 10    Instructions: This assignment is due Wednesday, December 9 . Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to.   Practice Problems: For additional practice with this material, please give the following problems from the course tetxbook a try.  Problems 1-25 (odds) in Exercises 8.1 (pg. 310-311)  Problems 1-13, 19-45 (odds) in Exercises 8.2 (pg. 325-326)  Problems 1-9, 11-33 (odds) in Exercises 8.2 (pg. 332-333)       Use variation of parameters to solve the system       After medication is injected into the bloodstream, it is circulated to various tissues that absorb the medication. Let denote the amount of medication in the bloodstream at time and let denote the amount of medication in the tissue. Assume that   Medication is absorbed by the tissue at a rate proportional to the amount of medication in the bloodstream.    The medication is consumed by the tissue at a rate proportional to the amount of medication there.    An initial dose is administered to the bloodstream, but no further doses are given.   Write, but do NOT solve a first-order IVP for and .      Find all equilibria for the system you described in problem 2. Sketch a phase portrait on the axes below and use it to classify your equilibria. Your phase portrait should include your equilibria and an example trajectory in each region of phase space.   A blank set of B\/T axes.     "
+  "body": " 📝 Homework 10    Instructions: This assignment is due Wednesday, December 9 . Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to.   Practice Problems: For additional practice with this material, please give the following problems from the course tetxbook a try.  Problems 1-25 (odds) in Exercises 8.1 (pg. 310-311)  Problems 1-13, 19-45 (odds) in Exercises 8.2 (pg. 325-326)  Problems 1-9, 11-33 (odds) in Exercises 8.2 (pg. 332-333)       Use variation of parameters to solve the system       After medication is injected into the bloodstream, it is circulated to various tissues that absorb the medication. Let denote the amount of medication in the bloodstream at time and let denote the amount of medication in the tissue. Assume that   Medication is absorbed by the tissue at a rate proportional to the amount of medication in the bloodstream.    The medication is consumed by the tissue at a rate proportional to the amount of medication there.    An initial dose is administered to the bloodstream, but no further doses are given.   Write and solve a first-order IVP for and .    "
 },
 {
   "id": "diffeq-hw10-3",
@@ -1105,16 +1105,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  After medication is injected into the bloodstream, it is circulated to various tissues that absorb the medication. Let denote the amount of medication in the bloodstream at time and let denote the amount of medication in the tissue. Assume that   Medication is absorbed by the tissue at a rate proportional to the amount of medication in the bloodstream.    The medication is consumed by the tissue at a rate proportional to the amount of medication there.    An initial dose is administered to the bloodstream, but no further doses are given.   Write, but do NOT solve a first-order IVP for and .   "
-},
-{
-  "id": "diffeq-hw10-5",
-  "level": "2",
-  "url": "diffeq-hw10.html#diffeq-hw10-5",
-  "type": "Worksheet Exercise",
-  "number": "3",
-  "title": "",
-  "body": "  Find all equilibria for the system you described in problem 2. Sketch a phase portrait on the axes below and use it to classify your equilibria. Your phase portrait should include your equilibria and an example trajectory in each region of phase space.   A blank set of B\/T axes.    "
+  "body": "  After medication is injected into the bloodstream, it is circulated to various tissues that absorb the medication. Let denote the amount of medication in the bloodstream at time and let denote the amount of medication in the tissue. Assume that   Medication is absorbed by the tissue at a rate proportional to the amount of medication in the bloodstream.    The medication is consumed by the tissue at a rate proportional to the amount of medication there.    An initial dose is administered to the bloodstream, but no further doses are given.   Write and solve a first-order IVP for and .   "
 }
 ]
 

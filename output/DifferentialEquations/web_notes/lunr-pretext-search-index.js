@@ -718,7 +718,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "4.2",
   "title": "Slope Fields",
-  "body": " Slope Fields    Students will be able to...    Interpret and draw slope fields.  Interpret and draw phase portraits.      Consider writing a linear ODE in the form We call the slope function for the system.      We can visualize the slope function by plotting at each point a small line segment with slope . The resulting diagram is called a slope field .      Sketch the direction field for       Let be the slope function for an autonomous ODE. The surfaces defined by where are called contours (isoclines) for the system. The surface defined by is called the equilibrium (nullcline) .      Show isoclines on the slope field from above.    "
+  "body": " Slope Fields    Students will be able to...    Interpret and draw slope fields.  Interpret and draw phase portraits.      Consider writing a linear ODE in the form We call the slope function for the system.      We can visualize the slope function by plotting at each point a small line segment with slope . The resulting diagram is called a slope field .      Sketch the direction field for       Let be the slope function for an autonomous ODE. The surfaces defined by where are called contours (isoclines) for the system. The surface defined by is called the equilibrium (nullcline) .      Show isoclines on the slope field from above.      We say an equilibrium is stable if all nearby trajectories converge to the equilibrium. If all nearby trajectories diverge, the equilibrium is unstable .    "
 },
 {
   "id": "diffeq-notes-4-2-2",
@@ -775,13 +775,22 @@ var ptx_lunr_docs = [
   "body": "  Show isoclines on the slope field from above.   "
 },
 {
+  "id": "def-stability",
+  "level": "2",
+  "url": "diffeq-notes-4-2.html#def-stability",
+  "type": "Definition",
+  "number": "4.2.6",
+  "title": "",
+  "body": "  We say an equilibrium is stable if all nearby trajectories converge to the equilibrium. If all nearby trajectories diverge, the equilibrium is unstable .   "
+},
+{
   "id": "diffeq-notes-4-3",
   "level": "1",
   "url": "diffeq-notes-4-3.html",
   "type": "Section",
   "number": "4.3",
   "title": "Parameter Space Analysis",
-  "body": " Parameter Space Analysis    Students will be able to...    Predict the effects of inital conditions on trajectories.  Predict the effects of boundary conditions on trajectories.      A variable exhibits harmonic motion if it can be described with an equation of the form    If , we call the motion driven .    If , we call the motion free .    If , we call the motion damped .    Free, undriven harmonic motion is called simple harmonic motion .         Consider solving the damped harmonic osciallator Given this is a linear homogeneous ODE, its general solution can be obtained through the method of characteristics. To make notation simpler, let's rewrite the problem as Then its characteristic polynomial has the roots This gives us three distinct cases to consider.    Suppose  . This would indicate we have two distinct real roots and the general solution is Plotting a graph shows a smooth nonoscillatory decaying motion. Hence, we say this system is overdamped .     Suppose  . This would indicate one repeated real root; the general solution is The graph of this system shows a similar behavior, but we notice that the system passes equilibrium at most once. In this case, we say the motion is critically damped .     Suppose  . This would indicate one conjugate pair of roots; the general solution becomes This system exhibits the oscillatory behavior we would expect, however the amplitude still decays in time: thanks to the term.       "
+  "body": " Parameter Space Analysis    Students will be able to...    Predict the effects of inital conditions on trajectories.  Predict the effects of boundary conditions on trajectories.       Sensitivity analysis is a modeling technique to observe how changes in parameters alter system behavior.      A variable exhibits harmonic motion if it can be described with an equation of the form    If , we call the motion driven .    If , we call the motion free .    If , we call the motion damped .    Free, undriven harmonic motion is called simple harmonic motion .         Consider solving the damped harmonic osciallator Given this is a linear homogeneous ODE, its general solution can be obtained through the method of characteristics. To make notation simpler, let's rewrite the problem as Then its characteristic polynomial has the roots This gives us three distinct cases to consider.    Suppose  . This would indicate we have two distinct real roots and the general solution is Plotting a graph shows a smooth nonoscillatory decaying motion. Hence, we say this system is overdamped .     Suppose  . This would indicate one repeated real root; the general solution is The graph of this system shows a similar behavior, but we notice that the system passes equilibrium at most once. In this case, we say the motion is critically damped .     Suppose  . This would indicate one conjugate pair of roots; the general solution becomes This system exhibits the oscillatory behavior we would expect, however the amplitude still decays in time: thanks to the term.         The set of all possible parameter values in a mathematical model is called the parameter space for the model.      Plot the equation in parameter space to visualize the damping scenarios.      Recall that and Use these to build a similar parameter space diagram in space.    "
 },
 {
   "id": "diffeq-notes-4-3-2",
@@ -793,22 +802,481 @@ var ptx_lunr_docs = [
   "body": "  Students will be able to...    Predict the effects of inital conditions on trajectories.  Predict the effects of boundary conditions on trajectories.   "
 },
 {
+  "id": "def-sensitivity-analysis",
+  "level": "2",
+  "url": "diffeq-notes-4-3.html#def-sensitivity-analysis",
+  "type": "Definition",
+  "number": "4.3.1",
+  "title": "",
+  "body": "   Sensitivity analysis is a modeling technique to observe how changes in parameters alter system behavior.   "
+},
+{
   "id": "def-harmonic-motion",
   "level": "2",
   "url": "diffeq-notes-4-3.html#def-harmonic-motion",
   "type": "Definition",
-  "number": "4.3.1",
+  "number": "4.3.2",
   "title": "",
   "body": "  A variable exhibits harmonic motion if it can be described with an equation of the form    If , we call the motion driven .    If , we call the motion free .    If , we call the motion damped .    Free, undriven harmonic motion is called simple harmonic motion .      "
 },
 {
-  "id": "diffeq-notes-4-3-4",
+  "id": "diffeq-notes-4-3-5",
   "level": "2",
-  "url": "diffeq-notes-4-3.html#diffeq-notes-4-3-4",
+  "url": "diffeq-notes-4-3.html#diffeq-notes-4-3-5",
   "type": "Example",
-  "number": "4.3.2",
+  "number": "4.3.3",
   "title": "",
   "body": "  Consider solving the damped harmonic osciallator Given this is a linear homogeneous ODE, its general solution can be obtained through the method of characteristics. To make notation simpler, let's rewrite the problem as Then its characteristic polynomial has the roots This gives us three distinct cases to consider.    Suppose  . This would indicate we have two distinct real roots and the general solution is Plotting a graph shows a smooth nonoscillatory decaying motion. Hence, we say this system is overdamped .     Suppose  . This would indicate one repeated real root; the general solution is The graph of this system shows a similar behavior, but we notice that the system passes equilibrium at most once. In this case, we say the motion is critically damped .     Suppose  . This would indicate one conjugate pair of roots; the general solution becomes This system exhibits the oscillatory behavior we would expect, however the amplitude still decays in time: thanks to the term.      "
+},
+{
+  "id": "def-parameter-space",
+  "level": "2",
+  "url": "diffeq-notes-4-3.html#def-parameter-space",
+  "type": "Definition",
+  "number": "4.3.4",
+  "title": "",
+  "body": "  The set of all possible parameter values in a mathematical model is called the parameter space for the model.   "
+},
+{
+  "id": "diffeq-notes-4-3-7",
+  "level": "2",
+  "url": "diffeq-notes-4-3.html#diffeq-notes-4-3-7",
+  "type": "Example",
+  "number": "4.3.5",
+  "title": "",
+  "body": "  Plot the equation in parameter space to visualize the damping scenarios.   "
+},
+{
+  "id": "diffeq-notes-4-3-8",
+  "level": "2",
+  "url": "diffeq-notes-4-3.html#diffeq-notes-4-3-8",
+  "type": "Example",
+  "number": "4.3.6",
+  "title": "",
+  "body": "  Recall that and Use these to build a similar parameter space diagram in space.   "
+},
+{
+  "id": "diffeq-notes-5-1",
+  "level": "1",
+  "url": "diffeq-notes-5-1.html",
+  "type": "Section",
+  "number": "5.1",
+  "title": "The Laplace Transform",
+  "body": " The Laplace Transform    Students will be able to...    Compute Laplace transforms of simple functions from the definition.  Use tables to compute inverse Laplace transforms.  Compute convolutions.  Use Laplace transform identities to compute Laplace transforms.      Let be a function that is integrable for . The Laplace transform of is provided the integral converges.      Compute .    From the definition, we compute       Suppose and . For any , we have       Compute .    By using the linearity of and results from our table of transforms, we compute       Suppose that . Changing our frame of reference, we can call the inverse Laplace transform of and we write       Earlier we showed that . So, we can write     Because these transforms can be very challenging to compute by hand, we often refer to a table of transforms as a tool to help us solve problems. The table allows us to not only determine transforms, but inverse transforms.    Use a transform table to compute .    From our table of transforms, we find the identity which is almost the format of our function. Notice we can write Therefore, we can write       Suppose and let . Then       Compute .    We know from our table of transforms that Therefore, by the translation property,       Let be continuous functions on . Their convolution is     A few warnings with convolutions.   Notice that the second function is the function that becomes translated. That said, convolution is NOT COMMUTATIVE.    Notice the integral is taken with respect to and the bounds are in terms of . After computing a convolution, you should obtain a function in your original variable only (no more ).       Suppose and . Then Similarly, we have       Compute     Observe that our function looks like the product of two entries in our table. So we write Now we can compute     "
+},
+{
+  "id": "diffeq-notes-5-1-2",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-2",
+  "type": "Objectives",
+  "number": "5.1",
+  "title": "",
+  "body": "  Students will be able to...    Compute Laplace transforms of simple functions from the definition.  Use tables to compute inverse Laplace transforms.  Compute convolutions.  Use Laplace transform identities to compute Laplace transforms.   "
+},
+{
+  "id": "def-Laplace-transform",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#def-Laplace-transform",
+  "type": "Definition",
+  "number": "5.1.1",
+  "title": "",
+  "body": "  Let be a function that is integrable for . The Laplace transform of is provided the integral converges.   "
+},
+{
+  "id": "diffeq-notes-5-1-4",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-4",
+  "type": "Example",
+  "number": "5.1.2",
+  "title": "",
+  "body": "  Compute .    From the definition, we compute    "
+},
+{
+  "id": "thm-linearity-of-Laplace-transform",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#thm-linearity-of-Laplace-transform",
+  "type": "Theorem",
+  "number": "5.1.3",
+  "title": "",
+  "body": "  Suppose and . For any , we have    "
+},
+{
+  "id": "diffeq-notes-5-1-6",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-6",
+  "type": "Example",
+  "number": "5.1.4",
+  "title": "",
+  "body": "  Compute .    By using the linearity of and results from our table of transforms, we compute    "
+},
+{
+  "id": "def-inverse-Laplace-transforms",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#def-inverse-Laplace-transforms",
+  "type": "Definition",
+  "number": "5.1.5",
+  "title": "",
+  "body": "  Suppose that . Changing our frame of reference, we can call the inverse Laplace transform of and we write    "
+},
+{
+  "id": "diffeq-notes-5-1-8",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-8",
+  "type": "Example",
+  "number": "5.1.6",
+  "title": "",
+  "body": "  Earlier we showed that . So, we can write    "
+},
+{
+  "id": "diffeq-notes-5-1-10",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-10",
+  "type": "Example",
+  "number": "5.1.7",
+  "title": "",
+  "body": "  Use a transform table to compute .    From our table of transforms, we find the identity which is almost the format of our function. Notice we can write Therefore, we can write    "
+},
+{
+  "id": "thm-translations",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#thm-translations",
+  "type": "Theorem",
+  "number": "5.1.8",
+  "title": "",
+  "body": "  Suppose and let . Then    "
+},
+{
+  "id": "diffeq-notes-5-1-12",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-12",
+  "type": "Example",
+  "number": "5.1.9",
+  "title": "",
+  "body": "  Compute .    We know from our table of transforms that Therefore, by the translation property,    "
+},
+{
+  "id": "def-convolution",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#def-convolution",
+  "type": "Definition",
+  "number": "5.1.10",
+  "title": "",
+  "body": "  Let be continuous functions on . Their convolution is    "
+},
+{
+  "id": "thm-convolution-thm",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#thm-convolution-thm",
+  "type": "Theorem",
+  "number": "5.1.11",
+  "title": "",
+  "body": "  Suppose and . Then Similarly, we have    "
+},
+{
+  "id": "diffeq-notes-5-1-16",
+  "level": "2",
+  "url": "diffeq-notes-5-1.html#diffeq-notes-5-1-16",
+  "type": "Example",
+  "number": "5.1.12",
+  "title": "",
+  "body": "  Compute     Observe that our function looks like the product of two entries in our table. So we write Now we can compute    "
+},
+{
+  "id": "diffeq-notes-5-2",
+  "level": "1",
+  "url": "diffeq-notes-5-2.html",
+  "type": "Section",
+  "number": "5.2",
+  "title": "Solving IVPs with the Laplace Transform",
+  "body": " Solving IVPs with the Laplace Transform    Students will be able to...    Use derivative identities to apply Laplace transforms to ODEs.  Use ODEs to solve IVPs.      Suppose are all continuous with exponential order on and that . If is at least piecewise continuous on , then       Use the Laplace transform to solve the IVP     First, we apply to both sides of the equation. Now we can apply our derivative transformation property. Substituting this back into the ODE, we get Now we take the inverse transform on both sides. This gives us Partial fraction decomposition gives Therefore,       Suppose . Then or equivalently, Repeated application yields       Suppose is piecewise continuous of exponential order on . Then or equivalently,       Solve the nonlinear ODE     We still start by tansforming Applying linearity we get Using the derivative identity Applying the other derivtive identity Applying initial conditions Taking derivatives Rewriting Separation of variables Inverse transform Translation identity     "
+},
+{
+  "id": "diffeq-notes-5-2-2",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#diffeq-notes-5-2-2",
+  "type": "Objectives",
+  "number": "5.2",
+  "title": "",
+  "body": "  Students will be able to...    Use derivative identities to apply Laplace transforms to ODEs.  Use ODEs to solve IVPs.   "
+},
+{
+  "id": "thm-transformed-deriv",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#thm-transformed-deriv",
+  "type": "Theorem",
+  "number": "5.2.1",
+  "title": "",
+  "body": "  Suppose are all continuous with exponential order on and that . If is at least piecewise continuous on , then    "
+},
+{
+  "id": "diffeq-notes-5-2-4",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#diffeq-notes-5-2-4",
+  "type": "Example",
+  "number": "5.2.2",
+  "title": "",
+  "body": "  Use the Laplace transform to solve the IVP     First, we apply to both sides of the equation. Now we can apply our derivative transformation property. Substituting this back into the ODE, we get Now we take the inverse transform on both sides. This gives us Partial fraction decomposition gives Therefore,    "
+},
+{
+  "id": "thm-transform-derivs",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#thm-transform-derivs",
+  "type": "Theorem",
+  "number": "5.2.3",
+  "title": "",
+  "body": "  Suppose . Then or equivalently, Repeated application yields    "
+},
+{
+  "id": "thm-transform-integral",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#thm-transform-integral",
+  "type": "Theorem",
+  "number": "5.2.4",
+  "title": "",
+  "body": "  Suppose is piecewise continuous of exponential order on . Then or equivalently,    "
+},
+{
+  "id": "diffeq-notes-5-2-7",
+  "level": "2",
+  "url": "diffeq-notes-5-2.html#diffeq-notes-5-2-7",
+  "type": "Example",
+  "number": "5.2.5",
+  "title": "",
+  "body": "  Solve the nonlinear ODE     We still start by tansforming Applying linearity we get Using the derivative identity Applying the other derivtive identity Applying initial conditions Taking derivatives Rewriting Separation of variables Inverse transform Translation identity    "
+},
+{
+  "id": "diffeq-notes-6-1",
+  "level": "1",
+  "url": "diffeq-notes-6-1.html",
+  "type": "Section",
+  "number": "6.1",
+  "title": "Review of Power Series",
+  "body": " Review of Power Series    Students will be able to...    Find the radius of convergence for Power Series  Refactor power series      Recall that an infinite series of the form is called a power series centered at . We say it converges to  if       Consider the series . Suppose that The ratio test states that the sum converges if and divergest if .      We can use the following tricks to reindex power series.    "
+},
+{
+  "id": "diffeq-notes-6-1-2",
+  "level": "2",
+  "url": "diffeq-notes-6-1.html#diffeq-notes-6-1-2",
+  "type": "Objectives",
+  "number": "6.1",
+  "title": "",
+  "body": "  Students will be able to...    Find the radius of convergence for Power Series  Refactor power series   "
+},
+{
+  "id": "def-power-series",
+  "level": "2",
+  "url": "diffeq-notes-6-1.html#def-power-series",
+  "type": "Definition",
+  "number": "6.1.1",
+  "title": "",
+  "body": "  Recall that an infinite series of the form is called a power series centered at . We say it converges to  if    "
+},
+{
+  "id": "thm-ratio-test",
+  "level": "2",
+  "url": "diffeq-notes-6-1.html#thm-ratio-test",
+  "type": "Theorem",
+  "number": "6.1.2",
+  "title": "",
+  "body": "  Consider the series . Suppose that The ratio test states that the sum converges if and divergest if .   "
+},
+{
+  "id": "diffeq-notes-6-1-5",
+  "level": "2",
+  "url": "diffeq-notes-6-1.html#diffeq-notes-6-1-5",
+  "type": "Example",
+  "number": "6.1.3",
+  "title": "",
+  "body": "  We can use the following tricks to reindex power series.   "
+},
+{
+  "id": "diffeq-notes-6-2",
+  "level": "1",
+  "url": "diffeq-notes-6-2.html",
+  "type": "Section",
+  "number": "6.2",
+  "title": "Power Series Solutions at Ordinary Points",
+  "body": " Power Series Solutions at Ordinary Points    Students will be able to...    Distinguish between ordinary and singular points.  Find power series solutions to ODEs centered at ordinary points.      Consider the differential equation (in standard form) We call the point  nonsingular if are analytic at . Otherwise, we call it singular       Every second-order linear ODE has two linearly independent power series solutions centered about its ordinary points.      Find two linearly-independent solutions to the IVP     Notice that only has singular points at . So, we can assume that the solutions have the form If they satisfy the ODE, then we should have Taking the derivatives gives us But now we have introduced zero terms. We can write this We can now incorporate the coefficients. We would like to be able to combine like terms here, but we can't for two reasons: The powers of don't match and neither do the starting points. Let's tackle them in order. We would like to count the powers of the same way in each power series, so we will introduce a dummy index . In the first power series, if we write So we get Next, it is typically easiest to increase starting points by stripping out terms. We write Now that each series starts from and has a common factor of , we can combine them into the single power series below. We can think of the RHS as the power series In this light, we see that each coefficient MUST be zero. This tells us two things. It also shows Now, applying our initial conditions, we see This shows that . Now we also know that . Using the other condition This shows that . In this way, we can use our three-term recurrence relation to determine the rest of the constants. For example, We can now write the solution as       Suppose the linear ODE of the form has a singular point at . We call that point regular if are differentiable for all . Otherwise, we call the point irregular .      Suppose is a regular singular point. Then there exists at least one solution of the form where is called the index of the solution.      Find a general power series solution to on .    First, we write the equation in standard form. Notice that is a singular point. Luckily, it is regular since are both differentiable at . Frobenius' theorem tells us that there is at least one solution of the form where the index is yet to be determined. Derivatives are Notice we cannot cancel terms out without knowing the value of . Plugging into the equation we get We can factor out a common factor of which will contribute no information to the solution. So we divide it out . Reindexing, we get The indical equation tells us The recurrence relation gives Notice if we must have the trivial solution. Let's ignore this case. When we get and when we get Therefore, we have and the general solution is still .    "
+},
+{
+  "id": "diffeq-notes-6-2-2",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#diffeq-notes-6-2-2",
+  "type": "Objectives",
+  "number": "6.2",
+  "title": "",
+  "body": "  Students will be able to...    Distinguish between ordinary and singular points.  Find power series solutions to ODEs centered at ordinary points.   "
+},
+{
+  "id": "def-ordinary-point",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#def-ordinary-point",
+  "type": "Definition",
+  "number": "6.2.1",
+  "title": "",
+  "body": "  Consider the differential equation (in standard form) We call the point  nonsingular if are analytic at . Otherwise, we call it singular    "
+},
+{
+  "id": "thm-existence-power-series",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#thm-existence-power-series",
+  "type": "Theorem",
+  "number": "6.2.2",
+  "title": "",
+  "body": "  Every second-order linear ODE has two linearly independent power series solutions centered about its ordinary points.   "
+},
+{
+  "id": "diffeq-notes-6-2-5",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#diffeq-notes-6-2-5",
+  "type": "Example",
+  "number": "6.2.3",
+  "title": "",
+  "body": "  Find two linearly-independent solutions to the IVP     Notice that only has singular points at . So, we can assume that the solutions have the form If they satisfy the ODE, then we should have Taking the derivatives gives us But now we have introduced zero terms. We can write this We can now incorporate the coefficients. We would like to be able to combine like terms here, but we can't for two reasons: The powers of don't match and neither do the starting points. Let's tackle them in order. We would like to count the powers of the same way in each power series, so we will introduce a dummy index . In the first power series, if we write So we get Next, it is typically easiest to increase starting points by stripping out terms. We write Now that each series starts from and has a common factor of , we can combine them into the single power series below. We can think of the RHS as the power series In this light, we see that each coefficient MUST be zero. This tells us two things. It also shows Now, applying our initial conditions, we see This shows that . Now we also know that . Using the other condition This shows that . In this way, we can use our three-term recurrence relation to determine the rest of the constants. For example, We can now write the solution as    "
+},
+{
+  "id": "def-regular-point",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#def-regular-point",
+  "type": "Definition",
+  "number": "6.2.4",
+  "title": "",
+  "body": "  Suppose the linear ODE of the form has a singular point at . We call that point regular if are differentiable for all . Otherwise, we call the point irregular .   "
+},
+{
+  "id": "thm-Frobenius",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#thm-Frobenius",
+  "type": "Theorem",
+  "number": "6.2.5",
+  "title": "",
+  "body": "  Suppose is a regular singular point. Then there exists at least one solution of the form where is called the index of the solution.   "
+},
+{
+  "id": "diffeq-notes-6-2-8",
+  "level": "2",
+  "url": "diffeq-notes-6-2.html#diffeq-notes-6-2-8",
+  "type": "Example",
+  "number": "6.2.6",
+  "title": "",
+  "body": "  Find a general power series solution to on .    First, we write the equation in standard form. Notice that is a singular point. Luckily, it is regular since are both differentiable at . Frobenius' theorem tells us that there is at least one solution of the form where the index is yet to be determined. Derivatives are Notice we cannot cancel terms out without knowing the value of . Plugging into the equation we get We can factor out a common factor of which will contribute no information to the solution. So we divide it out . Reindexing, we get The indical equation tells us The recurrence relation gives Notice if we must have the trivial solution. Let's ignore this case. When we get and when we get Therefore, we have and the general solution is still .   "
+},
+{
+  "id": "diffeq-notes-7-1",
+  "level": "1",
+  "url": "diffeq-notes-7-1.html",
+  "type": "Section",
+  "number": "7.1",
+  "title": "Gaussian Elimination",
+  "body": " Gaussian Elimination    Students will be able to...    Multiply matrices.  Solve systems of equations through Gaussian Elimination.      The following row operations can be conducted without changing the value of a matrix.   Rearranging    Scalar multiplication.    Linear combination.         Use Gaussian Elimination to solve       Suppose are both matrices. Their product is determined elementwise by     "
+},
+{
+  "id": "diffeq-notes-7-1-2",
+  "level": "2",
+  "url": "diffeq-notes-7-1.html#diffeq-notes-7-1-2",
+  "type": "Objectives",
+  "number": "7.1",
+  "title": "",
+  "body": "  Students will be able to...    Multiply matrices.  Solve systems of equations through Gaussian Elimination.   "
+},
+{
+  "id": "thm-row-ops",
+  "level": "2",
+  "url": "diffeq-notes-7-1.html#thm-row-ops",
+  "type": "Theorem",
+  "number": "7.1.1",
+  "title": "",
+  "body": "  The following row operations can be conducted without changing the value of a matrix.   Rearranging    Scalar multiplication.    Linear combination.      "
+},
+{
+  "id": "diffeq-notes-7-1-4",
+  "level": "2",
+  "url": "diffeq-notes-7-1.html#diffeq-notes-7-1-4",
+  "type": "Checkpoint",
+  "number": "7.1.2",
+  "title": "",
+  "body": "  Use Gaussian Elimination to solve    "
+},
+{
+  "id": "thm-mtx-mult",
+  "level": "2",
+  "url": "diffeq-notes-7-1.html#thm-mtx-mult",
+  "type": "Theorem",
+  "number": "7.1.3",
+  "title": "",
+  "body": "  Suppose are both matrices. Their product is determined elementwise by    "
+},
+{
+  "id": "diffeq-notes-7-2",
+  "level": "1",
+  "url": "diffeq-notes-7-2.html",
+  "type": "Section",
+  "number": "7.2",
+  "title": "Eigenvalues",
+  "body": " Eigenvalues    Students will be able to...    Compute eigenvalues of a matrix.  Find eigenvectors associated with eigenvalues.  Construct generalized eigenvectors for eigenvalues with higher multiplicity.      We call the  identity matrix where       Compute where       Suppose that is an matrix and . We call an eigenvalue of provided We call the eigenvector corresponding to . Together, form an eigenpair for .    Notice that we can write Results from linear algebra then show that . This is how we will find eigenvalues.    Find all eigenvalues for the matrix     Eigenvalues are the roots to the characteristic polynomial for the matrix. We compute This shows that .      Find all eigenvectors for the matrix     Recall that are eigenvalues for . Also recall that eigenvectors satisfy . So we solve Repeating for each eigenvalues gives     Sometimes, eigenvalues have higher multiplicity . When this happens, we don't quite have enough eigenvectors to go around, so we need to compute generalized eigenvectors . The procedure is as follows.    Find all eigenvectors for the matrix     "
+},
+{
+  "id": "diffeq-notes-7-2-2",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#diffeq-notes-7-2-2",
+  "type": "Objectives",
+  "number": "7.2",
+  "title": "",
+  "body": "  Students will be able to...    Compute eigenvalues of a matrix.  Find eigenvectors associated with eigenvalues.  Construct generalized eigenvectors for eigenvalues with higher multiplicity.   "
+},
+{
+  "id": "def-identity",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#def-identity",
+  "type": "Definition",
+  "number": "7.2.1",
+  "title": "",
+  "body": "  We call the  identity matrix where    "
+},
+{
+  "id": "diffeq-notes-7-2-4",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#diffeq-notes-7-2-4",
+  "type": "Example",
+  "number": "7.2.2",
+  "title": "",
+  "body": "  Compute where    "
+},
+{
+  "id": "def-eigenvalues",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#def-eigenvalues",
+  "type": "Definition",
+  "number": "7.2.3",
+  "title": "",
+  "body": "  Suppose that is an matrix and . We call an eigenvalue of provided We call the eigenvector corresponding to . Together, form an eigenpair for .   "
+},
+{
+  "id": "diffeq-notes-7-2-7",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#diffeq-notes-7-2-7",
+  "type": "Example",
+  "number": "7.2.4",
+  "title": "",
+  "body": "  Find all eigenvalues for the matrix     Eigenvalues are the roots to the characteristic polynomial for the matrix. We compute This shows that .   "
+},
+{
+  "id": "diffeq-notes-7-2-8",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#diffeq-notes-7-2-8",
+  "type": "Example",
+  "number": "7.2.5",
+  "title": "",
+  "body": "  Find all eigenvectors for the matrix     Recall that are eigenvalues for . Also recall that eigenvectors satisfy . So we solve Repeating for each eigenvalues gives    "
+},
+{
+  "id": "diffeq-notes-7-2-10",
+  "level": "2",
+  "url": "diffeq-notes-7-2.html#diffeq-notes-7-2-10",
+  "type": "Example",
+  "number": "7.2.6",
+  "title": "",
+  "body": "  Find all eigenvectors for the matrix    "
 }
 ]
 
