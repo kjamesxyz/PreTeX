@@ -176,11 +176,247 @@
         </statement>
     </exercise>
 
+    <p>
+        <alert>For problems 9-10 :</alert> Consider the partially-completed One-Way AnOVa table below.
+    </p>
+    <tabular>
+        <row>
+            <cell></cell>
+            <cell>df</cell>
+            <cell>SS</cell>
+            <cell>MS</cell>
+            <cell>F</cell>
+        </row>
+        <row>
+            <cell>Groups</cell>
+            <cell>2</cell>
+            <cell>938.37</cell>
+            <cell>469.18</cell>
+            <cell></cell>
+        </row>
+        <row>
+            <cell>Errors</cell>
+            <cell></cell>
+            <cell>24035.63</cell>
+            <cell>203.60</cell>
+            <cell></cell>
+        </row>
+        <row>
+            <cell>Total</cell>
+            <cell>120</cell>
+            <cell></cell>
+            <cell></cell>
+            <cell></cell>
+        </row>
+    </tabular>
+
+    <exercise>
+        <statement>
+            <p>
+                Compute the degrees of freedom in the errors. 
+                <ol marker="A." cols="4">
+                    <li><p> 6 </p></li>
+                    <li><p> 117 </p></li>
+                    <li><p> 118 </p></li>
+                    <li><p> 122 </p></li>
+                </ol>
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Compute the F statistic.
+                <ol marker="A." cols="4">
+                    <li><p> 0.05 </p></li>
+                    <li><p> 0.43 </p></li>
+                    <li><p> 2.30 </p></li>
+                    <li><p> 3.07 </p></li>
+                </ol>
+            </p>
+        </statement>
+    </exercise>
 
 
     <p>
         <alert>Free Response:</alert> There are 5 free-response questions worth 70 points total. For each problem, record your solution in the space provided. All answers <alert> must have justification </alert> in order to receive credit. <alert> If you use RStudio </alert> to answer a question, please write each line of code you used to compute your answer as justification. Please note that the <c>z.test</c>, <c>t.test</c>, <c>chisq.test</c>, and <c>aov</c> commands <alert>WILL NOT BE ACCEPTED</alert> as justification for your answers on this exam. 
     </p>
+
+    <exercise workspace="4in">
+        <statement>
+            <p>
+                A group of 459 randomly selected drivers were asked whether or not they wore a seatbelt while driving and how many ciggarettes they smoked per day. The results are summarized in the table below. 
+            </p>
+            <tabular>
+                <row>
+                    <cell> Smoking (#/day) </cell>
+                        <cell>0</cell>
+                        <cell>1-14</cell>
+                        <cell>15-34</cell>
+                        <cell>35 or more</cell>
+                        <cell>Total</cell>
+                </row>
+                <row>
+                    <cell> Wear Seat Belts</cell>
+                        <cell> 175 </cell>
+                        <cell> 20 </cell>
+                        <cell> 42 </cell>
+                        <cell> 6 </cell>
+                        <cell> 243 </cell>
+                </row>
+                <row>
+                    <cell> Don't Wear Seat Belts </cell>
+                        <cell> 149 </cell>
+                        <cell> 17 </cell>
+                        <cell> 41 </cell>
+                        <cell> 9 </cell>
+                        <cell> 213 </cell>
+                </row>
+                <row>
+                    <cell>Total</cell>
+                        <cell>324</cell>
+                        <cell>37</cell>
+                        <cell>83</cell>
+                        <cell>15</cell>
+                        <cell>459</cell>
+                </row>
+            </tabular>
+            <p>
+                The claim is then made that a driver's likelihood of wearing a seatbelt is independent from the number of ciggarettes they smoke per day. Test this claim with 5% significance. Clearly interpret your results in the context of the problem using plain language.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="4in">
+        <statement>
+            <p>
+                The weights (in kg) of randomly selected poplar trees growing in various environments were measured after their first year of life and are recorded in the table below. 
+            </p>
+            <tabular>
+                <row header="yes">
+                    <cell>No Treatment</cell>
+                    <cell>Fertilized</cell>
+                    <cell>Irrigated</cell>
+                    <cell>Fertilized and Irrigated</cell>
+                </row>
+                <row>
+                    <cell>1.21</cell>
+                    <cell>0.94</cell>
+                    <cell>0.07</cell>
+                    <cell>0.85</cell>
+                </row>
+                <row>
+                    <cell>1.57</cell>
+                    <cell>0.87</cell>
+                    <cell>0.66</cell>
+                    <cell>1.78</cell>
+                </row>
+                <row>
+                    <cell>0.56</cell>
+                    <cell>0.46</cell>
+                    <cell>0.10</cell>
+                    <cell>1.47</cell>
+                </row>
+                <row>
+                    <cell>0.13</cell>
+                    <cell>0.58</cell>
+                    <cell>0.82</cell>
+                    <cell>2.25</cell>
+                </row>
+                <row>
+                    <cell>1.30</cell>
+                    <cell>1.03</cell>
+                    <cell>0.94</cell>
+                    <cell>1.64</cell>
+                </row>
+            </tabular>
+            <p>
+                The mean and standard deviation of each group is recorded below. 
+            </p>
+            <tabular>
+                <row header="yes">
+                    <cell>Statistic</cell>
+                    <cell>No Treatment</cell>
+                    <cell>Fertilized</cell>
+                    <cell>Irrigated</cell>
+                    <cell>Fertilized and Irrigated</cell>
+                </row>
+                <row>
+                    <cell>Mean</cell>
+                    <cell>0.754</cell>
+                    <cell>0.776</cell>
+                    <cell>0.518</cell>
+                    <cell>1.598</cell>
+                </row>
+                <row>
+                    <cell>Standard Deviation</cell>
+                    <cell>0.4917</cell>
+                    <cell>0.2442</cell>
+                    <cell>0.4077</cell> 
+                    <cell>0.5089</cell>
+                </row>
+            </tabular>
+            <p>
+                The claim is made that the treatment of saplings affects their mean weight after the first year of life. Design and conduct a test for this claim at the 10% significance level. Clearly interpret the results of your test in the context of the problem using plain language. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <introduction>
+            <p>
+                The weights (in kg) and widths (in cm) measured from an overhead photograph of 6 randomly selected seals are shown below.
+            </p>
+            <tabular>
+                <row>
+                    <cell>Overhead Width (cm)</cell>
+                        <cell>7.2</cell>
+                        <cell>7.4</cell>
+                        <cell>9.8</cell>
+                        <cell>9.4</cell>
+                        <cell>8.8</cell>
+                        <cell>8.4</cell>
+                </row>
+                <row>
+                    <cell>Weight (kg)</cell>
+                        <cell>116</cell>
+                        <cell>154</cell>
+                        <cell>245</cell>
+                        <cell>202</cell>
+                        <cell>200</cell>
+                        <cell>191</cell>
+                </row>
+            </tabular>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    Let <m>Y</m> denote the weight and let <m>X</m> denote the overhead width of the seals. Sketch a <m>(X,Y)</m> scatterplot on the axes below. 
+                </p>
+                <image  width="40%" source="images/blankQ1axes.jpg">
+                    <shortdescription>A blank set of positive axes.</shortdescription>
+                </image>
+            </statement>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Find the equation of the regression line for weight, then sketch its graph onto the scatterplot. 
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Compute the linear correlation coefficient for the data. Interpret your result in the context of the problem using plain language. 
+                </p>
+            </statement>
+        </task>
+    </exercise>
 
     <exercise workspace="3in">
         <statement>
