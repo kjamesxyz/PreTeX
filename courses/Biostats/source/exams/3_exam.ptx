@@ -8,13 +8,13 @@
     </p>
 
     <p>
-        <alert>Multiple Choice:</alert> There are 8 multiple choice questions, each worth 5 points. Select one answer in each question by circling the letter corresponding to your selected answer. There is only one correct answer for each question. You will not be penalized for incorrect answers. 
+        <alert>Multiple Choice:</alert> There are 10 multiple choice questions, each worth 4 points. Select one answer in each question by circling the letter corresponding to your selected answer. There is only one correct answer for each question. You will not be penalized for incorrect answers. 
     </p>
 
     <exercise>
         <statement>
             <p>
-                Studies have shown that test scores increase proportionally to amount of time students spend studying. Which of the following scatterplots are most likely to represent this data?
+                Studies have shown that test scores (in %) increase proportionally with the amount of time (in hrs) students spend studying. Which of the following scatterplots are most likely to represent this data?
                 <ol marker="A." cols="2">
                     <li> 
                         <image width="80%" source="images/scatterA.png">
@@ -115,34 +115,37 @@
     </p>
     <tabular>
         <row header="yes">
-            <cell>Opinion</cell><cell>Low Income</cell><cell>Moderate Income</cell><cell>High Income</cell>
+            <cell>Opinion</cell><cell>Low Income</cell><cell>Moderate Income</cell><cell>High Income</cell><cell>Total</cell>
         </row>
         <row>
-            <cell>Excellent</cell> <cell>12</cell> <cell>34</cell> <cell>22</cell>
+            <cell>Excellent</cell> <cell>12</cell> <cell>34</cell> <cell>22</cell> <cell>68</cell>
         </row>
         <row>
-            <cell>Good</cell> <cell>69</cell> <cell>55</cell> <cell>81</cell>
+            <cell>Good</cell> <cell>69</cell> <cell>55</cell> <cell>81</cell> <cell>205</cell>
         </row>
         <row>
-            <cell>Neutral</cell> <cell>75</cell> <cell>61</cell> <cell>60</cell>
+            <cell>Neutral</cell> <cell>75</cell> <cell>61</cell> <cell>60</cell> <cell>196</cell>
         </row>
         <row>
-            <cell>Poor</cell> <cell>22</cell> <cell>28</cell> <cell>14</cell>
+            <cell>Poor</cell> <cell>22</cell> <cell>28</cell> <cell>14</cell> <cell>64</cell>
         </row>
         <row>
-            <cell>Awful</cell> <cell>22</cell> <cell>28</cell> <cell>14</cell>
+            <cell>Awful</cell> <cell>22</cell> <cell>28</cell> <cell>14</cell> <cell>64</cell>
+        </row>
+        <row>
+            <cell>Total</cell> <cell>200</cell> <cell>206</cell> <cell>191</cell> <cell>597</cell>
         </row>
     </tabular>
 
     <exercise>
         <statement>
             <p>
-                What is the probability a randomly selected lower class family has a good perception of the high schools? Round your answer to three decimal places.
+                What is the probability a randomly selected lower class family has a good perception of the high schools? 
                 <ol marker="A." cols="4">
-                    <li><p> 0.114 </p></li>
-                    <li><p> 0.337 </p></li>
-                    <li><p> 0.342 </p></li>
-                    <li><p> 0.637 </p></li>
+                    <li><p> 0.11 </p></li>
+                    <li><p> 0.34 </p></li>
+                    <li><p> 0.35 </p></li>
+                    <li><p> 0.64 </p></li>
                 </ol>
             </p>
         </statement>
@@ -151,12 +154,12 @@
     <exercise>
         <statement>
             <p>
-                Assuming the two variables are independent, how many middle class families would you expect to have a poor perception of the high schools? Round your answer to one decimal place.
+                Assuming the two variables are independent, how many middle class families would you expect to have a poor perception of the high schools? 
                 <ol marker="A." cols="4">
-                    <li><p> 21.4 </p></li>
-                    <li><p> 40.3 </p></li>
-                    <li><p> 75.6 </p></li>
-                    <li><p> 181.5 </p></li>
+                    <li><p> 0.05 </p></li>
+                    <li><p> 0.14 </p></li>
+                    <li><p> 0.44 </p></li>
+                    <li><p> 22.08 </p></li>
                 </ol>
             </p>
         </statement>
@@ -240,13 +243,13 @@
 
 
     <p>
-        <alert>Free Response:</alert> There are 5 free-response questions worth 70 points total. For each problem, record your solution in the space provided. All answers <alert> must have justification </alert> in order to receive credit. <alert> If you use RStudio </alert> to answer a question, please write each line of code you used to compute your answer as justification. Please note that the <c>z.test</c>, <c>t.test</c>, <c>chisq.test</c>, and <c>aov</c> commands <alert>WILL NOT BE ACCEPTED</alert> as justification for your answers on this exam. 
+        <alert>Free Response:</alert> There are 5 free-response questions worth 70 points total. For each problem, record your solution in the space provided. All answers <alert> must have justification </alert> in order to receive credit. <alert> If you use RStudio </alert> to answer a question, please write each line of code you used to compute your answer as justification. Please note that any commands of the form <c>___.test</c> <alert>WILL NOT BE ACCEPTED</alert> as justification for your answers on this exam. Unless specified otherwise, <alert>round all statistics to two decimal places</alert>. 
     </p>
 
     <exercise workspace="4in">
         <statement>
             <p>
-                A group of 459 randomly selected drivers were asked whether or not they wore a seatbelt while driving and how many ciggarettes they smoked per day. The results are summarized in the table below. 
+                [19 points] A group of 459 randomly selected drivers were asked whether or not they wore a seatbelt while driving and how many ciggarettes they smoked per day. The results are summarized in the table below. 
             </p>
             <tabular>
                 <row>
@@ -291,7 +294,7 @@
     <exercise workspace="4in">
         <statement>
             <p>
-                The weights (in kg) of randomly selected poplar trees growing in various environments were measured after their first year of life and are recorded in the table below. 
+                [19 points] The weights (in kg) of randomly selected poplar trees growing in various environments were measured after their first year of life and are recorded in the table below. 
             </p>
             <tabular>
                 <row header="yes">
@@ -341,6 +344,7 @@
                     <cell>Fertilized</cell>
                     <cell>Irrigated</cell>
                     <cell>Fertilized and Irrigated</cell>
+                    <cell>Total</cell>
                 </row>
                 <row>
                     <cell>Mean</cell>
@@ -348,6 +352,7 @@
                     <cell>0.776</cell>
                     <cell>0.518</cell>
                     <cell>1.598</cell>
+                    <cell>0.912</cell>
                 </row>
                 <row>
                     <cell>Standard Deviation</cell>
@@ -355,6 +360,7 @@
                     <cell>0.2442</cell>
                     <cell>0.4077</cell> 
                     <cell>0.5089</cell>
+                    <cell>0.5737</cell>
                 </row>
             </tabular>
             <p>
@@ -366,7 +372,7 @@
     <exercise>
         <introduction>
             <p>
-                The weights (in kg) and widths (in cm) measured from an overhead photograph of 6 randomly selected seals are shown below.
+                [19 points] The weights (in kg) and widths (in cm) measured from an overhead photograph of 6 randomly selected seals are shown below.
             </p>
             <tabular>
                 <row>
@@ -404,15 +410,7 @@
         <task workspace="0.5in">
             <statement>
                 <p>
-                    Find the equation of the regression line for weight, then sketch its graph onto the scatterplot. 
-                </p>
-            </statement>
-        </task>
-
-        <task workspace="0.25in">
-            <statement>
-                <p>
-                    Compute the linear correlation coefficient for the data. Interpret your result in the context of the problem using plain language. 
+                    Find the equation of the regression line for weight, then sketch its graph onto the scatterplot by plotting and labelling at least two points on the regression line. 
                 </p>
             </statement>
         </task>
@@ -421,7 +419,7 @@
     <exercise workspace="3in">
         <statement>
             <p>
-                In a survey of 850 randomly selected millenials 384 admitted to having pirated music, 314 claimed they have nver pirated music, and 52 did not respond. The claim is made that the majority of millenials have pirated music. Choose and conduct a <alert> nonparametric test </alert> to test this claim with 95% confidence. Interpret your results in the context of the problem using plain language. 
+                [13 points] In a survey of 850 randomly selected millenials 384 admitted to having pirated music, 314 claimed they have nver pirated music, and 52 did not respond. The claim is made that the majority of millenials have pirated music. Choose and conduct a <alert> nonparametric test </alert> to test this claim with 95% confidence. Interpret your results in the context of the problem using plain language. 
             </p>
         </statement>
     </exercise>
