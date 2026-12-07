@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="biostats-act-20" xmlns:xi="http://www.w3.org/2001/XInclude">
+
+    <title>🏫 Activity 20 - Final Project Workday 3</title>
+
+    <introduction>
+        <p> This assignment is due at the beginning of class on <alert> Wednesday, December 9</alert>. It is graded based on completeness according to the rubric available on Canvas. You are encouraged to use your notes and collaborate with your group members to complete this activity.</p>
+    </introduction>
+
+    
+    <exercise>
+        <introduction>
+            <p>
+                <alert> This problem is a portion of your final project </alert> and will involve heavier use of RStudio. Please save all of the code for this problem in an R script named <c>02_LASTNAME_FIRSTNAME_Activity20_Choice.r</c>. When you are finished with the problem, save your changes and submit the R script to the corresponding Activity 20 assignment in Canvas. There will be <alert>no Check-in</alert> submission for this portion of the assignment.
+            </p>
+
+            <p>
+                <alert>Goal:</alert> In this portion of the final project, you will ask your own statistical question about your data set. Then you will design a statistical experiment to test your claim, intepreting your findings in the context of the problem with plain language. 
+            </p>
+        </introduction>
+
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Examine the variables in your data set and formulate a statistical claim with your group members that could be validated by methods of our class. You could draw claims about means, proportions, regression, medians, differences, etc. Write the claim in plain language in the space below.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Write a null and alternative hypothesis for your claim in words and symbols in the space below. 
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Choose a significance level and an appropriate statistical test to evaluate your claim. Record your decisions in the space below. 
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Use RStudio to conduct your statistical test. You may want to consult the activity we did on the corresponding test for help.             
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Intepret your results in the context of the problem using plain language. 
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Summarize your findings in your written report. You should clearly decsribe <alert> why </alert> your test is appropriate for validating your claim. Furthermore, follow the Canvas rubric for the corresponding check-in for additional information to write.
+                </p>
+            </statement>
+        </task>
+
+    </exercise>
+
+
+</worksheet>

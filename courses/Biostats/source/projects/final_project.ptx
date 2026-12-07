@@ -124,6 +124,10 @@
       </row>
     </tabular>
 
+    <p>
+      Each portion of the project has its own grading rubric, which will be visible to you on Canvas under the corresponding <q>Check-in</q> assignment. In accordance with NACE competencies, you will also be assessed on your ability to professionally and effectively communicate your ideas, conclusions, and methodology. Each section may be penalized by 1 point for being written unprofessionally, and by 1 point for improper use of course concepts/vocabulary. 
+    </p>
+
   
   </subsection>
 
@@ -149,33 +153,49 @@
       </row>
       <row>
         <cell> Visual Aide </cell> 
-        <cell> 8 </cell>
-      </row>
-      <row>
-        <cell> Content Coverage </cell> 
-        <cell> 16 </cell>
-      </row>
-      <row>
-        <cell> Dissemination </cell> 
-        <cell> 8 </cell>
-      </row>
-      <row>
-        <cell> Communication*</cell> 
         <cell> 10 </cell>
       </row>
       <row>
+        <cell> Content Coverage </cell> 
+        <cell> 19 </cell>
+      </row>
+      <row>
+        <cell> Communication*</cell> 
+        <cell> 13 </cell>
+      </row>
+      <row>
         <cell> Professionalism* </cell> 
-        <cell> 4 </cell>
+        <cell> 5 </cell>
       </row>
       <row>
         <cell> Question &amp; Answer* </cell> 
-        <cell> 4 </cell>
+        <cell> 3 </cell>
       </row>
       <row>
         <cell> <alert> Total </alert> </cell> 
         <cell> <alert> 50 </alert> </cell>
       </row>
     </tabular>
+
+    <p>
+      The <alert>visual aide</alert> that your team creates should be legible and sparse. Inconsistent or inaccessible formatting in presentations can render them useless. For example, using a bright yellow font on a cyan background would give viewers headaches. Additionally, having too much information on your visual aid can render your persentation useless. The aid should serve to primary functions: keeping you on track, and helping spectators to summarize. 
+    </p>
+
+    <p>
+      You should <alert>cover</alert> each portion of your written report in your presentation as well. You should make clear the claim you tested, the methods you used to test the claim, and the conclusion you came to for each portion. Each section is worth 2 points, except for the <q>Dealer's choice</q> section, which is worth 3.
+    </p>
+
+    <p>
+      Your ability to <alert>communicate</alert> your ideas is a core part of your assessment for the project, and will be graded individually. You should use course terminology appropriately, but also be able to intrepret statistical results from your project in plain language. 
+    </p>
+
+    <p>
+      Please wear <alert>professional</alert> attire to your presentation. Remember, there will be recruiters in the audience! Additionally, you should use appropriate language when fielding questions and delivering your presentation. If you need assistance with obtaining professional attire, please see the cardinal closet! 
+    </p> 
+
+    <p>
+      Each student should ask and answer at least one <alert>question</alert> during the presentation period. You will receive 1 point for asking a question to another group and 2 points for answering a question during your presentation. 
+    </p> 
   </subsection>
 
   <subsection xml:id="biostats-projects-final-division-of-labor">

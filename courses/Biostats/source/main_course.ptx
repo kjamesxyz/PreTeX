@@ -41,6 +41,7 @@
             <xi:include href="./activities/17_activity_hyp_test_lm.ptx"/>
             <xi:include href="./activities/18_activity_nonparam.ptx"/>
             <xi:include href="./activities/19_activity_linreg_and_wrst.ptx"/>
+            <xi:include href="./activities/20_activity_dealers_choice.ptx"/>
         </chapter>
 
         <chapter xml:id="biostats-homework">
