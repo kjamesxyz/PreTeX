@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="exam-f">
+    <title>Final Exam - MATH-262-02</title>
+
+    <p>
+        <alert>Instructions:</alert> You have 110 minutes to take this exam. Please answer each question in the space provided. Answers without justification may <alert> earn no credit </alert>. You are permitted your signed prep work journal and a calculator on this exam. No other notes or electronic devices of any kind are allowed on this exam. Failure to comply may result in earning a 0 on any portion of this exam and/or being reported to the university. 
+    </p>
+
+    <!-- Classify -->
+    <exercise workspace="1in">
+        <statement>
+            <p>
+                Classify the differential equation <md> t \deriv{^3y}{t^3} - \left( \deriv{^4y}{t^4} \right) = y </md> according to its type, order, linearity, and homogeneity. 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- First-order without method of characteristics -->
+     <exercise workspace="1in">
+        <statement>
+            <p>
+                Show that the differential equation <md> yy' = x(y^2 + 1) </md> is separable, then solve with separation of variables.
+            </p>
+        </statement>
+
+     </exercise>
+
+    <!-- 1st-order inhomogeneous problem -->
+
+    <exercise workspace="3in">
+        <statement>
+            <p>
+                Use any method to solve the ODE <md> y'' - 2y' + 5y = e^t \cos(2t). </md> 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- Phase portrait -->
+
+    <exercise>
+        <introduction>
+            <p>
+                Suppose the slope field below corresponds to a first-order ODE.
+            </p>
+
+            <image  width="50%" source="images/slope_field_6.ptx">
+                <shortdescription>A slope field.</shortdescription>
+            </image>
+        </introduction>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Find all equilibria for the system. Use the slope field to justify your answer.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Consider the initial condition <m>y(-5)=1.</m> Sketch the graph of the corresponding trajectory onto the slope field. 
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Classify each of the equilibria you found in part (a). Justify your answers. 
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Laplace transform solve -->
+    <exercise workspace="3in">
+        <statement>
+            <p>
+                Use Laplace transforms to solve the IVP <md> y'' + 9e = e^t; \ y(0)=y'(0)=0.</md> 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- Series solution simple -->
+     <exercise workspace="5in">
+        <statement>
+            <p>
+                Find two linearly independent power series solutions about the nonsingular point <m>x = 0 </m> for the differential equation <md> (x-1)y'' + y' = 0.</md>
+            </p>
+        </statement>
+     </exercise>
+
+    <!-- Homogeneous system modelling -->
+     <exercise workspace="5in">
+        <statement>
+            <p>
+                Two large tanks A and B each hold 100 gal of brine. Initially, 100 lb of salt is dissolved in the solution in tank A and 50 lbs of salt is dissolved in the solution in tank B. The system is closed (meaning no fluid enters or leaves), but fluid flows from tank A to B at 2 gal/min and is recycled from B to A at a rate of 3 gal/min. Construct an IVP to model the number of pounds of salt in tank A <m>s_A</m> and in tank B <m>s_B</m> at time <m>t</m>. Then use your model to determine the amount of salt in tank B after <m>t=30</m> min. 
+            </p>
+        </statement>
+     </exercise>
+
+</worksheet>

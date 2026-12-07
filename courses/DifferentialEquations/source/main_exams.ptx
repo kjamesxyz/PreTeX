@@ -29,5 +29,11 @@
             
             <xi:include href="./exams/3_exam.ptx" />
         </chapter>
+
+        <chapter xml:id="ch-diffeq-final">
+            <title>Final</title>
+            
+            <xi:include href="./exams/f_exam.ptx"/>
+        </chapter>
     </book>
 </pretext>
