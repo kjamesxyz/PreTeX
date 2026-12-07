@@ -1015,7 +1015,7 @@ var ptx_lunr_docs = [
   "type": "🏫 Activity",
   "number": "4.3",
   "title": "Peer Evaluation",
-  "body": " Peer Evaluation    Instructions  This assignment is due at the beginning of class on Monday, December 14 . Failure to complete this assignment on time will result in a 20 point penalty to your final grade.  Write your name at the top of the evaluation sheet, then write the first name and last initial of each of your group members in the Group Member row.  For the first member of your group you listed, read the statements below. Use the likert scale given on the evaluation sheet to assign a score to the group member for each statement. Record your results on the evaluation sheet.      This team member listened to me.      I could get a hold of this team member outside of class.       This team member respected my ideas when I suggested them.      This team member contributed equitably to the project.       I felt comfortable around this team member.      This team member was present and prepared for working meetings.       This team member met expectations as a team lead.      This team member was helpful in overcoming obstacles or solving problems.      Use the likert scale below    Score  Meaning    1  Strongly Disagree    2  Disagree    3  Neutral or Unknown    4  Agree    5  Strongly Agree    to fill out the score sheet below according to the directions on the front side of this sheet.     Group Member          1         2         3         4         5         6         7         8             "
+  "body": " Peer Evaluation    Instructions  This assignment is due at the beginning of class on Monday, December 14 . Failure to complete this assignment on time will result in a 20 point penalty to your final grade.  Write your name at the top of the evaluation sheet, then write the first name and last initial of each of your group members in the Group Member row.  For the first member of your group you listed, read the statements below. Use the likert scale given on the evaluation sheet to assign a score to the group member for each statement. Record your results on the evaluation sheet.      This team member listened to me.      I could get a hold of this team member outside of class.       This team member respected my ideas when I suggested them.      This team member contributed equitably to the project.       I felt comfortable around this team member.      This team member was present and prepared for working meetings.       This team member met my expectations when they served as team lead.      This team member was helpful in overcoming obstacles or solving problems.      Use the likert scale below    Score  Meaning    1  Strongly Disagree    2  Disagree    3  Neutral or Unknown    4  Agree    5  Strongly Agree    to fill out the score sheet below according to the directions on the front side of this sheet.     Group Member          1         2         3         4         5         6         7         8             "
 },
 {
   "id": "biostats-final-project-peer-eval-2-2",
@@ -1078,7 +1078,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "4.3.7",
   "title": "",
-  "body": "  This team member met expectations as a team lead.   "
+  "body": "  This team member met my expectations when they served as team lead.   "
 },
 {
   "id": "biostats-final-project-peer-eval-2-9",
