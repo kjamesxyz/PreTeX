@@ -34,6 +34,7 @@
             <title>Final</title>
             
             <xi:include href="./exams/f_exam.ptx"/>
+            <xi:include href="./exams/practice_f_exam.ptx"/>
         </chapter>
     </book>
 </pretext>

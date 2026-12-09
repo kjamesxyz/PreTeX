@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="exam-f-practice">
+    <title>Practice Final Exam - MATH-262-02</title>
+
+    <!-- Classify -->
+    <exercise workspace="1in">
+        <statement>
+            <p>
+                Classify the differential equation <md> u''' + (u')^2 + uu'' = 0 </md> according to its type, order, linearity, and homogeneity. 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- First-order without method of characteristics -->
+     <exercise workspace="2in">
+        <statement>
+            <p>
+                Show that the IVP <md> y' = y(1-y); \ y(0)=\frac{1}{2} </md> is separable, then solve with separation of variables.
+            </p>
+        </statement>
+
+     </exercise>
+
+    <!-- 1st-order inhomogeneous problem -->
+
+    <exercise workspace="5in">
+        <statement>
+            <p>
+                Use any method to solve the ODE <md> y'' - 3y' + 2y = e^{3t}. </md> 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- Phase portrait -->
+
+    <exercise>
+        <introduction>
+            <p>
+                Suppose the slope field below corresponds to a first-order ODE.
+            </p>
+
+            <image width="50%" source="images/slope_field_4.png">
+                <shortdescription>A slope field.</shortdescription>
+            </image>
+        </introduction>
+
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Find all equilibria for the system. Use the slope field to justify your answer.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0in">
+            <statement>
+                <p>
+                    Consider the initial condition <m>y(2)=3.</m> Sketch the graph of the corresponding trajectory onto the slope field. 
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Classify each of the equilibria you found in part (a). Justify your answers. 
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <!-- Laplace transform solve -->
+    <exercise workspace="5in">
+        <statement>
+            <p>
+                Use Laplace transforms to solve the IVP <md> \ddot{x} + 4x = \cal{H}_\pi(t); \ x(0)=0, \ x'(0)=1.</md> 
+            </p>
+        </statement>
+    </exercise>
+
+    <!-- Series solution simple -->
+     <exercise workspace="6in">
+        <statement>
+            <p>
+                Find two linearly independent power series solutions about the nonsingular point <m>x = 1</m> for the differential equation <md> xy'' + 2y' + y = 0.</md>
+            </p>
+        </statement>
+     </exercise>
+
+    <!-- Homogeneous system modelling -->
+     <exercise workspace="5in">
+        <introduction>
+            <p>
+                A medication is distrubted to tissues by the bloodstream. Let <m>T(t)</m> be the amount of medication (in mg) in the tissue and let <m>B(t)</m> be the amount of medication in the bloodstream after <m>t</m> hours. The medication is absorbed by the tissue from the bloodstream at 0.3 mg/hr, where it then metabolizes the medication at 0.05 mg/hr. Tissue returns excess medication to the bloodstream at a rate of 0.1 mg/hr. An initial dose of 100 mg is injected intraveneously (into the bloodstream). 
+            </p>
+        </introduction>
+
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Model the amount of medication in the bloodstream and the tissue using a system of 1st-order IVPs.
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="3in">
+            <statement>
+                <p>
+                    Solve the system of differential equations you wrote in part (a).
+                </p>
+            </statement>
+        </task>
+
+        <task workspace="1in">
+            <statement>
+                <p>
+                    How much medication is in the tissue after 5 hours?
+                </p>
+            </statement>
+        </task>
+     </exercise>
+
+</worksheet>
