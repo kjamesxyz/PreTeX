@@ -35,5 +35,39 @@
                 format="html"
                 source="./courses/DifferentialEquations/source/main_exams.ptx"
                 publication="./courses/DifferentialEquations/publication/publication_exams.ptx"/>
+
+        <target name="stats-html" 
+                format="html"
+                source="./courses/Genstats/source/main_course.ptx"
+                publication="./courses/Genstats/publication/publication.ptx"
+                deploy-dir="output/Genstats/web_course"/>
+        
+        <target name="stats-notes" 
+                format="html"
+                source="./courses/Genstats/source/main_notes.ptx"
+                publication="./courses/Genstats/publication/publication_notes.ptx"
+                deploy-dir="output/Genstats/web_notes"/>
+
+        <target name="stats-exams" 
+                format="html"
+                source="./courses/Genstats/source/main_exams.ptx"
+                publication="./courses/Genstats/publication/publication_exams.ptx"/>
+
+        <target name="num-html" 
+                format="html"
+                source="./courses/Numerical/source/main_course.ptx"
+                publication="./courses/Numerical/publication/publication.ptx"
+                deploy-dir="output/Numerical/web_course"/>
+        
+        <target name="num-notes" 
+                format="html"
+                source="./courses/Numerical/source/main_notes.ptx"
+                publication="./courses/Numerical/publication/publication_notes.ptx"
+                deploy-dir="output/Numerical/web_notes"/>
+
+        <target name="num-exams" 
+                format="html"
+                source="./courses/Numerical/source/main_exams.ptx"
+                publication="./courses/Numerical/publication/publication_exams.ptx"/>
     </targets>
 </project>
