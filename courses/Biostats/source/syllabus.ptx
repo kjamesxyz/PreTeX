@@ -222,15 +222,15 @@
         </row>
         <row>
           <cell halign="right">C</cell>
-          <cell halign="left">64-71%</cell>
+          <cell halign="left">65-71%</cell>
         </row>
         <row>
           <cell halign="right">D</cell>
-          <cell halign="left">60-69%</cell>
+          <cell halign="left">55-64%</cell>
         </row>
         <row>
           <cell halign="right">F</cell>
-          <cell halign="left">0-59%</cell>
+          <cell halign="left">0-54%</cell>
         </row>
       </tabular>
     </table>
