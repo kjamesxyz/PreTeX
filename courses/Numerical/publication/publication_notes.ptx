@@ -138,8 +138,8 @@
     <!-- https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options -->
     <css
         theme="default-modern"
-        primary-color="#962A30"
-        secondary-color="#37954B"
+        primary-color="#D7540C"
+        secondary-color="#7E03CF"
         provide-dark-mode="no"
     />
 

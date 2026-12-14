@@ -4,10 +4,10 @@
   <title>Syllabus</title>
 
   <introduction>
-    <p> Welcome to MATH-132B-01 (Biostatistics)! This is the syllabus for our course. It is a document where you can find information about course policies and procedures. </p>
+    <p> Welcome to MATH-441 (Numerical Analysis)! This is the syllabus for our course. It is a document where you can find information about course policies and procedures. </p>
   </introduction>
   
-  <subsection xml:id="num-f26-syllabus-course-info">
+  <subsection xml:id="num-w26-syllabus-course-info">
   <title>Course Information</title>
 
   <p><dl>
@@ -26,13 +26,13 @@
     <li>
       <title>Meeting Room</title>
 
-      <p> Brown Hall Room 114 </p>
+      <p> Brown Hall Room 107 </p>
     </li>
 
     <li>
       <title>Meeting Time</title>
 
-      <p> Face-to-face on Mondays and Wednesdays from 2:30PM-4:20PM </p>
+      <p> Face-to-face on Mondays and Wednesdays from 1:00PM-2:20PM </p>
     </li>
   </dl></p>
 
@@ -42,13 +42,13 @@
     <p> My office is located in SW-341. This can be a bit difficult to find. The best way to get there is to use the staircase across the hall from the main entrance to the Zhanow library. Take the stairs to the top (third floor) and go down the hallway on your left as you exit the stairwell. My office is about halfway down the hall on the left. My office hours will be offered at the below times. </p>
     <blockquote>
       <p>
-        Monday: 1:00p-2:15p
+        Monday: 11:00a-12:00p
       </p>
       <p>
-        Tuesday (MPLC): 3:00p-4:30p
+        Tuesday (MPLC): 2:30p-4:00p
       </p>
       <p>
-        Wednesday: 1:00p-2:15p
+        Wednesday: 11:00a-12:00p
       </p>
     </blockquote>
     
@@ -84,11 +84,11 @@
   </paragraphs>
 
   <paragraphs>
-    <title>What do we do in MATH-132B?</title>
+    <title>What do we do in MATH-441?</title>
 
-    <p> The course catalog describes this course, simply, as a variant of MATH-132A with special emphasis on biology and health sciences. While this is true, it is not very descriptive. </p>
+    <p> The course catalog describes this course as covering the <q>Theory of matrices. Numerical solution of linear and non-linear algebraic equations and eigenvalue problems; curve fitting; interpolation theory; numerical integration; differentiation and solution of differential equations; algorithms and computer programming.</q> </p>
 
-    <p> Statistics, in general, is the study of the collection and analysis of data. In the health and biological sciences, professionals regularly deal with highly impactful and sensitive data. Interpretation and dissemination of this data are valuable and marketable capabilities for anyone interested in these professions. In this class, we will begin developing these skills with the foundations of statistical inference. </p>
+    <p> Numerical analysis, in general, is truly the study of approximation. It pertains to the design and theory surrounding algorithms and iterative procedures, as well as the stability of math in floating-point arithmetic (on a computer). </p>
   </paragraphs>
 
   <paragraphs xml:id="num-f26-syllabus-slos">
@@ -97,23 +97,18 @@
     <p> Students that pass this course will be able to...
       <ol>
         <li> <p> Classify types of data. </p> </li>
-        <li> <p> Describe quantitative data using measures of center and spread. </p> </li>
-        <li> <p> Organize data into diagrams. </p> </li>
-        <li> <p> Formulate claims into a hypothesis testing framework. </p> </li>
-        <li> <p> Interpret the graphs of probability distributions and use them to adjcuate claims. </p> </li>
-        <li> <p> Implement processes learned in class in the programming language R. </p> </li>
       </ol>
     </p>
   </paragraphs>
     
   <paragraphs xml:id="num-syllabus-prereq">
     <title>Prerequisites</title>
-    <p> The completion of MATH-082 or a satisfactory score on the mathematics placement test is required for enrollment in this course. </p>
+    <p> The completion of MATH-262 and one other 300-level MATH course is required to take this course. </p>
   </paragraphs>
 
   <paragraphs xml:id="num-syllabus-mats">
     <title>Required Materials</title>
-    <p> There is no official text for the course, but I suggest using the below free, open-source textbooks. 
+    <p> There is no official text for the course, but I will reference the below texts in designing content for this course and would recommend you consult them as well. 
       <ul>  
         <li><p> <url href="https://www.openintro.org/book/os/">OpenIntro Statistic </url> can be confusing to access for the first time. It will ask you for a donation, but <alert> the donation is optional </alert>. To access the book without donation, simply set the price to $0. </p></li>
         <li><p> <url href="https://stats.libretexts.org/Bookshelves/Applied_Statistics/Mikes_Biostatistics_Book_(Dohm)"> Mike's Biostatistics Book </url> is another great resource, but can be a little bit tricky to navigate. </p> </li>
