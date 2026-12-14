@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+    <xi:include href="./docinfo.ptx" />
+    <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
+    <book>
+        <title>Numerical Analysis</title>
+        <subtitle>MATH-441 Winter 2026</subtitle>
+
+        <xi:include href="./frontmatter.ptx" />
+
+        
+
+        <chapter xml:id="num-welcome-to-class">
+            <title>Welcome to Class!</title>
+
+            <xi:include href="./syllabus.ptx" />
+        </chapter>
+
+        <chapter xml:id="num-activities">
+            <title>Activities</title>
+            
+            <xi:include href="./activities/1_activity_intro.ptx"/>
+            
+        </chapter>
+
+        <chapter xml:id="num-homework">
+            <title>Homework</title>
+            
+            <xi:include href="./homework/1_homework.ptx"/>
+            
+        </chapter>
+
+    </book>
+</pretext>
