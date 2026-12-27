@@ -332,163 +332,163 @@
         <cell>Due Dates</cell>
       </row>
       <row>
-        <cell>Tues. Jan 12</cell>
-        <cell>Intro to Course &amp; Python </cell> 
+        <cell> Jan 12</cell>
+        <cell>Intro to Course &amp; Python Setup </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Jan 14</cell>
-        <cell></cell> 
-        <cell></cell> 
-      </row>
-      <row>
-        <cell>Tues. Jan 19</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Jan 14</cell>
+        <cell>Intro to Python</cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Jan 21</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Jan 19</cell>
+        <cell>Numerical Methods &amp; Measuring Error</cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Jan 26</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Jan 21</cell>
+        <cell>Bisection Method </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Jan 28</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Jan 26</cell>
+        <cell>Newton's &amp; Secant Method</cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Feb 4</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Jan 28</cell>
+        <cell>Workday</cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Feb 6</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Feb 4</cell>
+        <cell>Midterm 1</cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Feb 11</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Feb 6</cell>
+        <cell> Review of Linear Algebra </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Feb 13</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Feb 11</cell>
+        <cell> LU Decomposition </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Feb 18</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Feb 13</cell>
+        <cell> Iterative methods </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Feb 20</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Feb 18</cell>
+        <cell> Measuring Convergence </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Feb 25</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Feb 20</cell>
+        <cell> Least-Squares Approximation </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Feb 27</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Feb 25</cell>
+        <cell> Error Analysis </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Mar 2</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Feb 27</cell>
+        <cell> Workday </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Mar 4</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Mar 2</cell>
+        <cell> <alert> NO CLASS (SPRING BREAK) </alert> </cell> 
+        <cell> </cell> 
+      </row>
+      <row>
+        <cell> Mar 4</cell>
+        <cell> <alert> NO CLASS (SPRING BREAK) </alert> </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Mar 9</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Mar 9</cell>
+        <cell> Hermite Interpolation </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Mar 11</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Mar 11</cell>
+        <cell> Spline Interpolation </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Mar 16</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Mar 16</cell>
+        <cell> Workday </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Mar 18</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Mar 18</cell>
+        <cell> Midterm 2 </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Mar 23</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Mar 23</cell>
+        <cell> Numerical Differentiation </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Mar 25</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Mar 25</cell>
+        <cell> Quadrature Rules </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Mar 30</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Mar 30</cell>
+        <cell> Gaussian Quadrature </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Apr 1</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Apr 1</cell>
+        <cell> Composite Trapezoid Rule </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Apr 6</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Apr 6</cell>
+        <cell> Workday </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Apr 8</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Apr 8</cell>
+        <cell> Midterm 3 </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Apr 13</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Apr 13</cell>
+        <cell> Euler's Method </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Apr 15</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Apr 15</cell>
+        <cell> Runge-Kutta Methods </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Apr 20</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Apr 20</cell>
+        <cell> Final Project Workday </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Apr 22</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Apr 22</cell>
+        <cell> Final Project Workday </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Tues. Apr 27</cell>
-        <cell>Intro to Course + RStudio Setup</cell> 
+        <cell> Apr 27</cell>
+        <cell> <alert> NO CLASS (FINALS WEEK) </alert> </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell>Thurs. Apr 29</cell>
-        <cell> Intro to Probability &amp; Statistics </cell> 
+        <cell> Apr 29</cell>
+        <cell> <alert> FINAL EXAM </alert> </cell> 
         <cell></cell> 
       </row>
       
