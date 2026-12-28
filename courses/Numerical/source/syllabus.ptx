@@ -96,7 +96,12 @@
 
     <p> Students that pass this course will be able to...
       <ol>
-        <li> <p> Classify types of data. </p> </li>
+        <li> <p> Analyze the errors in numerical approximations. </p> </li>
+        <li> <p> Understand and implement numerical methods for approximating solutions to single-variable algebraic equations. </p> </li>
+        <li> <p> Understand and implement numerical methods for approximating solutions to systems of linear algebraic equations. </p> </li>
+        <li> <p> Understand and implement interpolation techniques. </p> </li>
+        <li> <p> Understand and implement numerical differentiation and integration techniques. </p> </li>
+        <li> <p> Understand and implement explicit techniques for approximating the solution to ODEs. </p> </li>
       </ol>
     </p>
   </paragraphs>
@@ -161,19 +166,19 @@
         </row>
         <row>
           <cell halign="right">Homework</cell>
-          <cell halign="left">18%</cell>
+          <cell halign="left">20%</cell>
         </row>
         <row>
           <cell halign="right">Labs</cell>
-          <cell halign="left">18%</cell>
+          <cell halign="left">30%</cell>
         </row>
         <row>
-          <cell halign="right">Midterms</cell>
-          <cell halign="left">42%</cell>
+          <cell halign="right">Practicals</cell>
+          <cell halign="left">30%</cell>
         </row>
         <row>
           <cell halign="right">Final Project</cell>
-          <cell halign="left">22%</cell>
+          <cell halign="left">20%</cell>
         </row>
         <row>
           <cell halign="right"><alert>Total</alert></cell>
@@ -234,21 +239,21 @@
     <paragraphs>
       <title>Homework</title>
       <p>
-        There will be a homework assignment due every Wednesday (except for the first week of class, over Thanksgiving break, and the Wednesdays following exams). I will pass out a printed copies of homework assignments in class, but they will also be available on Canvas. Each homework assignment is free response, will be worth 20 points, and consist of at most 5 questions for which you will submit handwritten (or LaTeXed) solutions.
+        There are 10 homework assignments throughout the semester, each due on a <alert> Thursday at the beginning of class </alert>. I will pass out a printed copies of homework assignments in class, but they will also be available on Canvas. Each assignment is worth 20 points and consists of at most 5 questions for which you will submit handwritten (or LaTeXed) solutions and/or code.
       </p>
     </paragraphs>
 
     <paragraphs>
       <title>Labs</title>
       <p>
-        There will be a lab assignment due every Monday (except for the first week of class). These assignments will be worth 20 points each and require you to write and submit Python code that implements various algorithms from our class. These assignments will be submitted to Canvas and will be graded based on a rubric that will be made available with each assignment.
+        There will be three lab assignments, each worth 10% of your grade (for a total of 30% of your grade). These are longer programming-specific requirements. They are tentatively scheduled to be due on Tuesday, Feb. 4; Thursday, Mar. 18; and Thursday, Apr. 8. You will receive the assigment at the beginning of the class period before it is due and will have that full class period to work in-class on the assignment. The code you write for these assignments will be submitted to Canvas. You will be required to use this code to answer questions on your practical exams (see section below). 
       </p>
     </paragraphs>
 
     <paragraphs>
-      <title>Midterms</title>
+      <title>Practicals</title>
 
-      <p> There will be three midterm exams, each worth 14% of your grade (for a total of 42%). They are tentatively scheduled for Monday, September 28; Monday, October 26; and Wednesday, December 2. You will need a writing utensil for the exams, and you will be permitted your access to your prep work journal (pending approval) and RStudio on a classroom computer during the exams. No other notes or electronic devices of any kind will be permitted during exams. Exams will be free response, worth 100 points, and will be graded with partial credit. </p>
+      <p> There will be three practical exams, each worth 10% of your grade (for a total of 30% of your grade). They are tentatively scheduled for Tuesday, Feb. 4; Thursday, Mar. 18; and Thursday, Apr. 8. These exams will consist of free-response questions that will require you to use concepts/theory from the class together with the code you have written on your lab assignments. You will need a writing utensil for the exams, and you will be permitted your access to your prep work journal (pending approval). </p>
     </paragraphs>
 
     <paragraphs>
@@ -263,8 +268,8 @@
       <p> Please observe the following late policies.
         <ul>
           <li><p><alert>Homeworks:</alert> Homework assignments will be penalized by 5 points for each class period they are late. </p></li>
-          <li><p><alert>Labs:</alert> Lab assignments will be penalized by 5 points for each class period they are late. </p></li>
-          <li><p><alert>Midterms:</alert> If you are unable to attend a midterm exam, you are permitted one makeup exam over the course of the semester. You must notify me within 24 hours after the exam is held. </p></li>
+          <li><p><alert>Labs:</alert> Lab assignments cannot be accepted late.  </p></li>
+          <li><p><alert>Practicals:</alert> If you are unable to attend a practical exam, you are permitted one makeup exam over the course of the semester. You must notify me within 24 hours after the exam is held. </p></li>
           <li><p><alert>Final Presentations: </alert> There is no makeup opportunity for the presentation portion of your final project.</p></li>
         </ul>
       </p>
@@ -278,8 +283,8 @@
 
       <p> Please observe the following extra credit policies. These are the only extra credit opportunities that will be offered over the semester. 
         <ul>
-          <li><p><alert>Engagement:</alert> I will drop 10 points from your engagement grade at the end of the semester, meaning that you get ``two free absences''.</p></li>
-          <li><p><alert>Midterms:</alert> Each midterm exam will have 110 points, but will only be graded out of 100. This means you can earn up to 110% on each midterm. </p></li>
+
+          <li><p><alert>Practicals:</alert> You will be able to score up to 110% on every practical exam. </p></li>
         </ul>
       </p>
     </paragraphs>
@@ -333,53 +338,53 @@
       </row>
       <row>
         <cell> Jan 12</cell>
-        <cell>Intro to Course &amp; Python Setup </cell> 
+        <cell> Intro to Course &amp; Tech Setup </cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Jan 14</cell>
-        <cell>Intro to Python</cell> 
+        <cell> Intro to Python</cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Jan 19</cell>
-        <cell>Numerical Methods &amp; Measuring Error</cell> 
+        <cell> Numerical Methods &amp; Measuring Error</cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Jan 21</cell>
-        <cell>Bisection Method </cell> 
-        <cell></cell> 
+        <cell> Bisection Method </cell> 
+        <cell> Homework 1 </cell> 
       </row>
       <row>
         <cell> Jan 26</cell>
-        <cell>Newton's &amp; Secant Method</cell> 
+        <cell> Newton's &amp; Secant Method</cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Jan 28</cell>
-        <cell>Workday</cell> 
-        <cell></cell> 
+        <cell> Review of Linear Algebra </cell> 
+        <cell> Homework 2 </cell> 
       </row>
       <row>
         <cell> Feb 4</cell>
-        <cell>Midterm 1</cell> 
-        <cell></cell> 
-      </row>
-      <row>
-        <cell> Feb 6</cell>
-        <cell> Review of Linear Algebra </cell> 
-        <cell></cell> 
-      </row>
-      <row>
-        <cell> Feb 11</cell>
         <cell> LU Decomposition </cell> 
         <cell></cell> 
       </row>
       <row>
+        <cell> Feb 6</cell>
+        <cell> Lab 1 </cell> 
+        <cell> Homework 3 </cell> 
+      </row>
+      <row>
+        <cell> Feb 11</cell>
+        <cell> Practical 1 </cell> 
+        <cell> Lab 1 </cell> 
+      </row>
+      <row>
         <cell> Feb 13</cell>
         <cell> Iterative methods </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Feb 18</cell>
@@ -388,18 +393,18 @@
       </row>
       <row>
         <cell> Feb 20</cell>
-        <cell> Least-Squares Approximation </cell> 
-        <cell></cell> 
+        <cell> Lagrange Interpolation </cell> 
+        <cell> Homework 4 </cell> 
       </row>
       <row>
         <cell> Feb 25</cell>
-        <cell> Error Analysis </cell> 
+        <cell> Hermite Interpolation </cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Feb 27</cell>
-        <cell> Workday </cell> 
-        <cell></cell> 
+        <cell> Spline Interpolation </cell> 
+        <cell> Homework 5 </cell> 
       </row>
       <row>
         <cell> Mar 2</cell>
@@ -413,33 +418,33 @@
       </row>
       <row>
         <cell> Mar 9</cell>
-        <cell> Hermite Interpolation </cell> 
+        <cell> Least-Squares Approximation </cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Mar 11</cell>
-        <cell> Spline Interpolation </cell> 
-        <cell></cell> 
+        <cell> Gram-Schmidt Orthogonalization </cell> 
+        <cell> Homework 7 </cell> 
       </row>
       <row>
         <cell> Mar 16</cell>
-        <cell> Workday </cell> 
+        <cell> Lab 2 Workday </cell> 
         <cell></cell> 
       </row>
       <row>
         <cell> Mar 18</cell>
         <cell> Midterm 2 </cell> 
-        <cell></cell> 
+        <cell> Homework 8 </cell> 
       </row>
       <row>
         <cell> Mar 23</cell>
         <cell> Numerical Differentiation </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Mar 25</cell>
         <cell> Quadrature Rules </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Mar 30</cell>
@@ -449,27 +454,27 @@
       <row>
         <cell> Apr 1</cell>
         <cell> Composite Trapezoid Rule </cell> 
-        <cell></cell> 
+        <cell> Homework 9</cell> 
       </row>
       <row>
         <cell> Apr 6</cell>
-        <cell> Workday </cell> 
-        <cell></cell> 
+        <cell> Lab 3 Workday </cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Apr 8</cell>
         <cell> Midterm 3 </cell> 
-        <cell></cell> 
+        <cell> Homework 10 </cell> 
       </row>
       <row>
         <cell> Apr 13</cell>
         <cell> Euler's Method </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Apr 15</cell>
         <cell> Runge-Kutta Methods </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Apr 20</cell>
@@ -479,7 +484,7 @@
       <row>
         <cell> Apr 22</cell>
         <cell> Final Project Workday </cell> 
-        <cell></cell> 
+        <cell> </cell> 
       </row>
       <row>
         <cell> Apr 27</cell>
