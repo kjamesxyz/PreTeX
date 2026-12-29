@@ -254,7 +254,7 @@
     <paragraphs>
       <title>Midterms</title>
 
-      <p> There will be two midterm exams, each worth 20% of your grade (for a total of 40%). They are tentatively scheduled for <alert>Thursday, February 20 and Thursday, April 1</alert>. You will need a writing utensil for the exams, and you will be permitted your access to your prep work journal (pending approval) and RStudio on a classroom computer during the exams. No other notes or electronic devices of any kind will be permitted during exams. Exams will be free response, worth 100 points, and will be graded with partial credit. </p>
+      <p> There will be two midterm exams, each worth 20% of your grade (for a total of 40%). They are tentatively scheduled for <alert>Thursday, February 18 and Thursday, April 1</alert>. You will need a writing utensil for the exams, and you will be permitted your access to your prep work journal (pending approval) and RStudio on a classroom computer during the exams. No other notes or electronic devices of any kind will be permitted during exams. Exams will be free response, worth 100 points, and will be graded with partial credit. </p>
     </paragraphs>
 
     <paragraphs>
@@ -284,7 +284,7 @@
 
       <p> Please observe the following extra credit policies. These are the only extra credit opportunities that will be offered over the semester. 
         <ul>
-          <li><p><alert>Engagement:</alert> I will drop 10 points from your engagement grade at the end of the semester, meaning that you get ``two free absences''.</p></li>
+          <li><p><alert>Engagement:</alert> I will drop your 2 lowest activity grades at the end of the semester and drop 4 attendance points, effectively giving you ``two free absences''.</p></li>
           <li><p><alert>Midterms &amp; Final:</alert> You will have the opportunity to score up to 110% on every exam. For example, if a midterm has 110 points on it, it will be graded out of 100. </p></li>
         </ul>
       </p>
@@ -368,42 +368,42 @@
         <cell> Homework 2 </cell> 
       </row>
       <row>
-        <cell> Feb 4</cell>
+        <cell> Feb 2</cell>
         <cell> Boxplots </cell> 
         <cell></cell> 
       </row>
       <row>
-        <cell> Feb 6</cell>
+        <cell> Feb 4</cell>
         <cell> Frequency Tables </cell> 
         <cell> Homework 3 </cell> 
       </row>
       <row>
-        <cell> Feb 11</cell>
+        <cell> Feb 9</cell>
         <cell> Histograms </cell> 
         <cell> </cell> 
       </row>
       <row>
-        <cell> Feb 13</cell>
+        <cell> Feb 11</cell>
         <cell> Sampling Errors &amp; Bias  </cell> 
         <cell> Homework 4 </cell> 
       </row>
       <row>
-        <cell> Feb 18</cell>
+        <cell> Feb 16</cell>
         <cell> Review </cell> 
         <cell> </cell> 
       </row>
       <row>
-        <cell> Feb 20</cell>
+        <cell> Feb 18</cell>
         <cell> <alert>Midterm 1</alert> </cell> 
         <cell> Homework 5 </cell> 
       </row>
       <row>
-        <cell> Feb 25</cell>
+        <cell> Feb 23</cell>
         <cell> Discrete Probability Distributions   </cell> 
         <cell> </cell> 
       </row>
       <row>
-        <cell> Feb 27</cell>
+        <cell> Feb 25</cell>
         <cell> Continuous Probability Distributions </cell> 
         <cell> </cell> 
       </row>
@@ -465,7 +465,7 @@
       <row>
         <cell> Apr 8</cell>
         <cell> Scatterplots, Covariance, &amp; Correlation </cell> 
-        <cell> Homework 10 </cell> 
+        <cell>  </cell> 
       </row>
       <row>
         <cell> Apr 13</cell>
@@ -475,7 +475,7 @@
       <row>
         <cell> Apr 15</cell>
         <cell> Inference on Correlation </cell> 
-        <cell> </cell> 
+        <cell> Homework 10 </cell> 
       </row>
       <row>
         <cell> Apr 20</cell>
@@ -485,7 +485,7 @@
       <row>
         <cell> Apr 22</cell>
         <cell> Review </cell> 
-        <cell> </cell> 
+        <cell> Homework 11 </cell> 
       </row>
       <row>
         <cell> Apr 27</cell>
