@@ -4,7 +4,7 @@
     <xi:include href="./docinfo.ptx" />
     <!-- By creating a PreTeXt "book" for the course, we can split components into "chapters" -->
     <book>
-        <title>Biostatics Exams</title>
+        <title>Statistics Exams</title>
         <subtitle>MATH-132B Fall 2026</subtitle>
 
         <xi:include href="./frontmatter_exams.ptx" />
