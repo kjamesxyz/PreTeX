@@ -14,7 +14,8 @@
         <chapter xml:id="stats-welcome-to-class">
             <title>Welcome to Class!</title>
 
-            <xi:include href="./syllabus.ptx" />
+            <xi:include href="./syllabus-w27-03.ptx" />
+            <xi:include href="./syllabus-w27-06.ptx" />
         </chapter>
 
         <chapter xml:id="stats-activities">
