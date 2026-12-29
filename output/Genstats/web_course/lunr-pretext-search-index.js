@@ -55,103 +55,67 @@ var ptx_lunr_docs = [
   "body": " Letter Grade Distribution    Letter Grade  Required Score    A  92-100%    A-  88-91%    B+  84-87%    B  80-83%    B-  76-79%    C+  72-75%    C  64-71%    D  55-64%    F  0-54%    "
 },
 {
-  "id": "biostats-act-1",
+  "id": "stats-act1",
   "level": "1",
-  "url": "biostats-act-1.html",
-  "type": "🏫 Activity",
+  "url": "stats-act1.html",
+  "type": "Worksheet",
   "number": "2.1",
-  "title": "Intro to Prob &amp; Stats",
-  "body": " Intro to Prob & Stats   This assignment is due at the beginning of class on Wednesday, September 9 . It is graded based on completeness according to the rubric available on Canvas. It is open notes and collaboration with your group members is encouraged.      Prep Work: Record your answers to the following prompts in your prep work journal. Your answers should be the only material entered into your journal. Do not include supporting definitions, theorems, examples, or remarks of any kind.     Record the Addition Rule into your prep work journal.       Determine whether each of the following are true or false. Write a sentence to justify your answer.     A bag of marbles consist of 5 red, 4 green, and 3 blue marbles. If you draw a marble out of the bag at random, it is more likely to be red than blue or green.      When rolling 2 dice, it is just as likely to roll a sum of 5 as it is to roll a sum of 6.      When drawing cards from a standard deck of playing cards, red cards are disjoint from face cards.      Since all of the above statements have been false, this statement is more likely to be true.       Let's play a game! In each scenario, you can choose to flip a coin 10 times or 100 times. Which should you choose to have the best odds at winning in each scenario and why?     You win the game if you flip heads more than 60% of the time.      You win the game if you flip heads more than 40% of the time.      You win the game if you flip heads between 49% and 51% of the time.       The American Community Survey is a survey that provides communities with information to help them make service investment decisions every year. According to the 2024 survey, 12.1% of American live below the poverty line and 23.8% of Americans speak a language other than English at home. The survey reports that 4.2% of Americans fall into both categories. Consider the experiment of randomly selecting an American. Let be the event that they live below the poverty line and let be the event that they speak a language other than English at home.     Is disjoint from ? Explain your answer.      Draw a Venn Diagram in the space below and fill in each region with its corresponding probability.       In each of the below experiments, identify the sample and statistic measured. Then infer the population and parameter of interest from the study. Finally, suggest one way you might adapt the experiment to change the bias in the results.     For one month, the manager of a fitness center spends their lunch breaks asking their clinetelle to fill out customer service serveys on their way out of the gym.      An optometrist begins working at a new practice. She asks all of her new patients for the reason they lastvisited the office in a message through the patient portal.      A microbiologist records which species are present in riverbed samples taken from three different locations at Zilwaukee Riverfront Park.     "
+  "title": "Activity 1 - Intro to Prob &amp; Stats",
+  "body": " Activity 1 - Intro to Prob & Stats   This assignment is graded based on completeness according to the rubric available on Canvas. Collaborationwith your group members on this assignment is encouraged.     For each of the following statistical experiments, distinguish between the population and sample. Then, identify the statistic collected and classify its data.     A researcher wants to estimate the average height of women aged 20 years or older. From a random sample of 45 women, the researcher obtains a sample mean height of 63.9 inches.      A college wants to estimate the average temperature in its lecture halls during a weekday. It records the temperature, in degrees Celsius, in 20 randomly selected lecture halls at noon.      A college wants to assess students’ satisfaction with campus dining. It surveys 100 randomly selected freshmen, asking them to rate it as very dissatisfied, dissatisfied, neutral, satisfied, or very satisfied.       Below is a diagram of Breslin Center at Michigan State University. The athletic director wants to know how their ticket holders feel about the pricing of their single game tickets.   A diagram of seating sections at Breslin center.      Describe one way to collect a simple random sample of 100 ticket holders.      Describe one way to collect a systematic sample of 100 ticket holders.      Describe one way to collect a stratified sample of 100 ticket holders.      Describe one way to collect a cluster sample of 100 ticket holders.      Describe one way to collect a convenience sample of 100 ticket holders.       A nutritionist wants to estimate the mean amount of sodium consumed by children under the age of 10. Describe a sampling technique the nutritionist could use that may generate each of the following types of bias.     Sampling error      Nonrandom sampling error      Nonsampling error     "
 },
 {
-  "id": "biostats-act-1-3",
+  "id": "stats-act1-3",
   "level": "2",
-  "url": "biostats-act-1.html#biostats-act-1-3",
+  "url": "stats-act1.html#stats-act1-3",
   "type": "Worksheet Exercise",
   "number": "2.1.1",
   "title": "",
-  "body": "   Prep Work: Record your answers to the following prompts in your prep work journal. Your answers should be the only material entered into your journal. Do not include supporting definitions, theorems, examples, or remarks of any kind.     Record the Addition Rule into your prep work journal.    "
+  "body": "  For each of the following statistical experiments, distinguish between the population and sample. Then, identify the statistic collected and classify its data.     A researcher wants to estimate the average height of women aged 20 years or older. From a random sample of 45 women, the researcher obtains a sample mean height of 63.9 inches.      A college wants to estimate the average temperature in its lecture halls during a weekday. It records the temperature, in degrees Celsius, in 20 randomly selected lecture halls at noon.      A college wants to assess students’ satisfaction with campus dining. It surveys 100 randomly selected freshmen, asking them to rate it as very dissatisfied, dissatisfied, neutral, satisfied, or very satisfied.    "
 },
 {
-  "id": "biostats-act-1-4",
+  "id": "stats-act1-4",
   "level": "2",
-  "url": "biostats-act-1.html#biostats-act-1-4",
+  "url": "stats-act1.html#stats-act1-4",
   "type": "Worksheet Exercise",
   "number": "2.1.2",
   "title": "",
-  "body": "  Determine whether each of the following are true or false. Write a sentence to justify your answer.     A bag of marbles consist of 5 red, 4 green, and 3 blue marbles. If you draw a marble out of the bag at random, it is more likely to be red than blue or green.      When rolling 2 dice, it is just as likely to roll a sum of 5 as it is to roll a sum of 6.      When drawing cards from a standard deck of playing cards, red cards are disjoint from face cards.      Since all of the above statements have been false, this statement is more likely to be true.    "
+  "body": "  Below is a diagram of Breslin Center at Michigan State University. The athletic director wants to know how their ticket holders feel about the pricing of their single game tickets.   A diagram of seating sections at Breslin center.      Describe one way to collect a simple random sample of 100 ticket holders.      Describe one way to collect a systematic sample of 100 ticket holders.      Describe one way to collect a stratified sample of 100 ticket holders.      Describe one way to collect a cluster sample of 100 ticket holders.      Describe one way to collect a convenience sample of 100 ticket holders.    "
 },
 {
-  "id": "biostats-act-1-5",
+  "id": "stats-act1-5",
   "level": "2",
-  "url": "biostats-act-1.html#biostats-act-1-5",
+  "url": "stats-act1.html#stats-act1-5",
   "type": "Worksheet Exercise",
   "number": "2.1.3",
   "title": "",
-  "body": "  Let's play a game! In each scenario, you can choose to flip a coin 10 times or 100 times. Which should you choose to have the best odds at winning in each scenario and why?     You win the game if you flip heads more than 60% of the time.      You win the game if you flip heads more than 40% of the time.      You win the game if you flip heads between 49% and 51% of the time.    "
+  "body": "  A nutritionist wants to estimate the mean amount of sodium consumed by children under the age of 10. Describe a sampling technique the nutritionist could use that may generate each of the following types of bias.     Sampling error      Nonrandom sampling error      Nonsampling error    "
 },
 {
-  "id": "biostats-act-1-6",
-  "level": "2",
-  "url": "biostats-act-1.html#biostats-act-1-6",
-  "type": "Worksheet Exercise",
-  "number": "2.1.4",
-  "title": "",
-  "body": "  The American Community Survey is a survey that provides communities with information to help them make service investment decisions every year. According to the 2024 survey, 12.1% of American live below the poverty line and 23.8% of Americans speak a language other than English at home. The survey reports that 4.2% of Americans fall into both categories. Consider the experiment of randomly selecting an American. Let be the event that they live below the poverty line and let be the event that they speak a language other than English at home.     Is disjoint from ? Explain your answer.      Draw a Venn Diagram in the space below and fill in each region with its corresponding probability.    "
-},
-{
-  "id": "biostats-act-1-7",
-  "level": "2",
-  "url": "biostats-act-1.html#biostats-act-1-7",
-  "type": "Worksheet Exercise",
-  "number": "2.1.5",
-  "title": "",
-  "body": "  In each of the below experiments, identify the sample and statistic measured. Then infer the population and parameter of interest from the study. Finally, suggest one way you might adapt the experiment to change the bias in the results.     For one month, the manager of a fitness center spends their lunch breaks asking their clinetelle to fill out customer service serveys on their way out of the gym.      An optometrist begins working at a new practice. She asks all of her new patients for the reason they lastvisited the office in a message through the patient portal.      A microbiologist records which species are present in riverbed samples taken from three different locations at Zilwaukee Riverfront Park.    "
-},
-{
-  "id": "biostats-hw1",
+  "id": "stats-hw1",
   "level": "1",
-  "url": "biostats-hw1.html",
-  "type": "🏫 Activity",
+  "url": "stats-hw1.html",
+  "type": "Worksheet",
   "number": "3.1",
-  "title": "📝 Homework 1",
-  "body": " 📝 Homework 1    Instructions: This assignment is due Wednesday, September 9 . Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to.     Consider the experiment of rolling a fair 6-sided die. Find three distinct events such that                           Of the 10,000 loans recorded in RStudio's loans data set, 1,495 loans were joint applications, 4,789 applicant had a mortgage, and 950 fell into both categories. Use this data to fill in the Venn Diagram below.   An empty Venn Diagram in a box.       \"Banglish\" is a colloquial term for Romaised Bengali. BANTEN is an open data set consisting of 14,000 Banglish-English sentence pairs used to train AI to translate Banglish to English. Identify the statistic measured from this sample. Then infer the population and parameter of interest for the study.      Consider the data set below     Sex  Sleep  Bedtime  Countries  Dread    1  Male  5  12-2  13  3    2  Female  7  10-12  7  2    3  Female  5.5  12-2  1  4       List all variables in this data set.      How many data points are there?      What is the sample size?     "
+  "title": "Homework 1",
+  "body": " Homework 1    Instructions: Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to. Answers without justification will receive no credit .     A petroleum engineer wants to estimate the average oil output per well in the United States. From a simple random sample of 50 wells throughout the United States, the official obtains a sample mean of 10.7 barrels per day. Identify the population, parameter, sample, and statistic presented by the study.      For each of the following data, classify it by type and level of measurement. If it is quantitative, determine whether it is discrete or continuous.     The number of hairs on your knuckle.      Your favorite color.      Military rank (Lieutenant, Private, etc.)      Jersey numbers     "
 },
 {
-  "id": "biostats-hw1-3",
+  "id": "stats-hw1-3",
   "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-3",
+  "url": "stats-hw1.html#stats-hw1-3",
   "type": "Worksheet Exercise",
   "number": "3.1.1",
   "title": "",
-  "body": "  Consider the experiment of rolling a fair 6-sided die. Find three distinct events such that                        "
+  "body": "  A petroleum engineer wants to estimate the average oil output per well in the United States. From a simple random sample of 50 wells throughout the United States, the official obtains a sample mean of 10.7 barrels per day. Identify the population, parameter, sample, and statistic presented by the study.   "
 },
 {
-  "id": "biostats-hw1-4",
+  "id": "stats-hw1-4",
   "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-4",
+  "url": "stats-hw1.html#stats-hw1-4",
   "type": "Worksheet Exercise",
   "number": "3.1.2",
   "title": "",
-  "body": "  Of the 10,000 loans recorded in RStudio's loans data set, 1,495 loans were joint applications, 4,789 applicant had a mortgage, and 950 fell into both categories. Use this data to fill in the Venn Diagram below.   An empty Venn Diagram in a box.    "
-},
-{
-  "id": "biostats-hw1-5",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-5",
-  "type": "Worksheet Exercise",
-  "number": "3.1.3",
-  "title": "",
-  "body": "  \"Banglish\" is a colloquial term for Romaised Bengali. BANTEN is an open data set consisting of 14,000 Banglish-English sentence pairs used to train AI to translate Banglish to English. Identify the statistic measured from this sample. Then infer the population and parameter of interest for the study.   "
-},
-{
-  "id": "biostats-hw1-6",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-6",
-  "type": "Worksheet Exercise",
-  "number": "3.1.4",
-  "title": "",
-  "body": "  Consider the data set below     Sex  Sleep  Bedtime  Countries  Dread    1  Male  5  12-2  13  3    2  Female  7  10-12  7  2    3  Female  5.5  12-2  1  4       List all variables in this data set.      How many data points are there?      What is the sample size?    "
+  "body": "  For each of the following data, classify it by type and level of measurement. If it is quantitative, determine whether it is discrete or continuous.     The number of hairs on your knuckle.      Your favorite color.      Military rank (Lieutenant, Private, etc.)      Jersey numbers    "
 }
 ]
 
