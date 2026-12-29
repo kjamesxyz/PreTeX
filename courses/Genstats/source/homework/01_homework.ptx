@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="stats-hw1">
+<title>Homework 1</title>
+    <introduction>
+        <p> <alert>Instructions:</alert> Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to. Answers without justification will <alert>receive no credit</alert>. </p>
+    </introduction>
+
+    
+    <exercise workspace="1in">
+        <statement>
+            <p>
+                A petroleum engineer wants to estimate the average oil output per well in the United States. From a simple random sample of 50 wells throughout the United States, the official obtains a sample mean of 10.7 barrels per day. Identify the population, parameter, sample, and statistic presented by the study.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="0.25in">
+        <introduction>
+            <p>
+                For each of the following data, classify it by type and level of measurement. If it is quantitative, determine whether it is discrete or continuous. 
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    The number of hairs on your knuckle. 
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Your favorite color.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Military rank (Lieutenant, Private, etc.)
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Jersey numbers
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</worksheet>

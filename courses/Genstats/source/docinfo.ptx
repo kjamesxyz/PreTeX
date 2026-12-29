@@ -2,7 +2,7 @@
 
 <docinfo xmlns:xi="http://www.w3.org/2001/XInclude">
 
-  <rename element="worksheet">🏫 Activity</rename>
+  <!-- <rename element="worksheet">🏫 Activity</rename> -->
 
   <macros>
     

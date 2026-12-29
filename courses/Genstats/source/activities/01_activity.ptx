@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="stats-act1" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Activity 1 - Intro to Prob &amp; Stats</title>
+
+  <introduction>
+    <p> This assignment is graded based on completeness according to the rubric available on Canvas. Collaborationwith your group members on this assignment is encouraged. </p>
+  </introduction>
+
+  <exercise workspace="1in">
+    <introduction>
+        <p>
+            For each of the following statistical experiments, distinguish between the population and sample. Then, identify the statistic collected and classify its data.  
+        </p>
+    </introduction>
+
+    <task>
+        <statement>
+            <p>
+                A researcher wants to estimate the average height of women aged 20 years or older. From a random sample of 45 women, the researcher obtains a sample mean height of 63.9 inches.
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                A college wants to estimate the average temperature in its lecture halls during a weekday. It records the temperature, in degrees Celsius, in 20 randomly selected lecture halls at noon.
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                A college wants to assess students’ satisfaction with campus dining. It surveys 100 randomly selected freshmen, asking them to rate it as very dissatisfied, dissatisfied, neutral, satisfied, or very satisfied.  
+            </p>
+        </statement>
+    </task>
+
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <introduction>
+        <p> Below is a diagram of Breslin Center at Michigan State University. The athletic director wants to know how their ticket holders feel about the pricing of their single game tickets.  </p>
+            <image source="images/stadium.png" width="50%">
+                <shortdescription>A diagram of seating sections at Breslin center. </shortdescription>
+            </image>
+    </introduction>
+
+    <task>
+        <statement>
+            <p>
+                Describe one way to collect a simple random sample of 100 ticket holders.
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Describe one way to collect a systematic sample of 100 ticket holders.
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Describe one way to collect a stratified sample of 100 ticket holders. 
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Describe one way to collect a cluster sample of 100 ticket holders. 
+            </p>
+        </statement>
+    </task>
+
+    <task>
+        <statement>
+            <p>
+                Describe one way to collect a convenience sample of 100 ticket holders. 
+            </p>
+        </statement>
+    </task>
+  </exercise>
+
+    <exercise workspace="0.5in">
+        <introduction>
+            <p>
+                A nutritionist wants to estimate the mean amount of sodium consumed by children under the age of 10. Describe a sampling technique the nutritionist could use that may generate each of the following types of bias. 
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    Sampling error
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Nonrandom sampling error
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Nonsampling error
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    
+
+
+</worksheet>

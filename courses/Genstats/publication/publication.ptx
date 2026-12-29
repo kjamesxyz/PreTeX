@@ -9,7 +9,7 @@
       <tableofcontents level="2" />
 
       <worksheet>
-        <first-page-header left="Name:______________________________" right="Section:_______"/>
+        <first-page-header left="Name:______________________________" right="Section:_______ Due:_______"/>
       </worksheet>
 
     <!-- Visibility of exercise components where they first appear.          -->
