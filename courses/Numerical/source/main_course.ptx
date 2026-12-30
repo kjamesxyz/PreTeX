@@ -17,17 +17,10 @@
             <xi:include href="./syllabus.ptx" />
         </chapter>
 
-        <chapter xml:id="num-activities">
-            <title>Activities</title>
-            
-            <xi:include href="./activities/01_activity.ptx"/>
-            
-        </chapter>
-
         <chapter xml:id="num-homework">
             <title>Homework</title>
             
-            <xi:include href="./homework/1_homework.ptx"/>
+            <xi:include href="./homework/01_homework.ptx"/>
             
         </chapter>
 

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="num-hw1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Homework 1</title>
+
+    <introduction>
+        <p> 
+            This assignment is due at the beginning of class on <alert> Thursday, January 21</alert>. Please record all written responses in the space provided. Create a Colab notebook called <c>Lastname_441_hw1.ipynb</c>. Use this notebook for all code you write during this activity. When you are finished with your assignment, please download this notebook as an .ipynb and submit it to the assignment on Canvas. 
+        </p>
+    </introduction>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a variable with appropriate data type that records your name, age, height in ft. rounded to the tenths place, and whether or not you are a full time student. Then, use a formatted string to print each variable and its value. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                You and your 3 friends have gone out to dinner. The total bill is $141.62. You decide to leave an 18% tip and then split the bill evenly. Use Python to compute your portion of the bill. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a list with 3 of your favorite snacks. <q>Eat</q> one of them by removing it from the list. Then add a new snack to replace it. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Ask 3 of your classmates for their favorite musical artist/band. Create a dictionary that maps their first name to their answer. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a function that returns the absolute value of a number using an <c>if</c> statement.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Print the statement <q>&lt;CLASSMATE&gt;'s favorite band is &lt;BAND&gt;</q> using a for loop on the dictionary you created in problem 4. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <introduction>
+            <p>
+                Use <c>numpy</c> to create a random <m>5 \times 3</m> array of integers called <m>A</m>. Then, do each of the following. 
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    Print <m>A_{23}</m>.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Print the 4th row of <m>A</m>. 
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Print the 2nd column of <m>A</m>. 
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Create another random <m>3\times 3</m> array called <m>B</m>. Then perform <m>AB</m>. 
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+
+</worksheet>
