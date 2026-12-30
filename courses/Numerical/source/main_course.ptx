@@ -20,7 +20,7 @@
         <chapter xml:id="num-activities">
             <title>Activities</title>
             
-            <xi:include href="./activities/1_activity_intro.ptx"/>
+            <xi:include href="./activities/01_activity.ptx"/>
             
         </chapter>
 

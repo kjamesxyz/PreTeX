@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="num-act1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Python Basics</title>
+
+    <introduction>
+        <p> This assignment is due at the beginning of class on <alert> Tuesday, January 19 </alert>. It is graded based on completeness according to the rubric available on Canvas. It is open notes and collaboration with your group members is encouraged. </p>
+
+        <p>
+            Create a Colab notebook called <c>Lastname_441_act1.ipynb</c>. Use this notebook for all code you write during this activity. 
+        </p>
+    </introduction>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a variable with appropriate data type that records your name, age, height (in in.) and whether or not you are a full time student. Then, use a formatted string to print each variable and its value. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                You and your 3 friends have gone out to dinner. The total bill is $141.62. You decide to leave an 18% tip and then split the bill evenly. Use Python to compute your portion of the bill. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a list with 3 of your favorite snacks. <q>Eat</q> one of them by removing it from the list. Then add a new snack to replace it. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Ask 3 of your classmates for their favorite musical artist/band. Create a dictionary that maps their first name to their answer. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a function that returns the absolute value of a number using an <c>if</c> statement.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Print the statement <q>&lt;CLASSMATE&gt;'s favorite band is &lt;BAND&gt;</q> using a for loop on the dictionary you created in problem 4. 
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <statement>
+            <p>
+                Create a function that returns the factorial of a number using a <c>while</c> loop.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="0.25in">
+        <statement>
+            <p>
+                Use Python to calculate <m>0.1 + 0.2</m>. How does it compare to how you would calculate it by hand (exactly)?
+            </p>
+        </statement>
+    </exercise>
+
+
+
+</worksheet>

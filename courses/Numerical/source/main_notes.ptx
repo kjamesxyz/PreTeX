@@ -9,10 +9,11 @@
 
         <xi:include href="./frontmatter_notes.ptx" />
 
-        <chapter xml:id="num-notes-1-introduction">
-            <title>Intro to Probability &amp; Statistics</title>
+        <chapter xml:id="num-notes-1-python">
+            <title>Python for Scientific Computing</title>
             
-            <xi:include href="./notes/1_intro_to_prob_and_stats.ptx"/>
+            <xi:include href="./notes/01_01_colab_setup.ptx"/>
+            <xi:include href="./notes/01_02_python_basics.ptx" />
         </chapter>
 
     </book>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="num-notes-1-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Basics of Python</title>
+    
+    <objectives>
+        <introduction>
+            <p>
+                Students will be able to...
+            </p>
+        </introduction>
+        <ol>
+            <li><p> Instantiate variables. </p></li>
+            <li><p> Understand Python's basic data types. </p></li>
+            <li><p> Perform basic math operations in Python. </p></li>
+            <li><p> Form and edit lists in Python. </p></li>
+            <li><p> Form and edit dictionaries in Python. </p></li>
+            <li><p> Construct If, For, and While loops in Python. </p></li>
+            <li><p> Build functions in Python. </p></li>
+            <li><p> Identify roundoff errors in Python. </p></li>
+        </ol>
+    </objectives>
+
+    <definition xml:id="def-py-variable">
+        <statement>
+            <p>
+                When we want our program to remember a particular quantity, we create a <alert>variable</alert>: a name that refers to that value. 
+            </p>
+        </statement>
+    </definition>
+
+    <definition xml:id="def-data-type">
+        <statement>
+            <p>
+                Every variable has a <alert>data type</alert> associated to it. In Python, there are 4 basic data types:
+                <ul>
+                    <li>
+                        <p>
+                            <alert>Int:</alert> Integer values
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <alert>Float:</alert> Real numbers. The name comes from the fact they are represented in <q>floating-point arithmetic</q>, which we will learn more about alter. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <alert>Boolean:</alert> Truth value
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <alert>String:</alert> A word/phrase. The name comes from the fact they are represented as a <q>string</q> of characters. 
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </statement>
+    </definition>
+
+    <p>
+        In Python, we can perform basic mathematical operations with various characters. 
+        <ul>
+            <li>
+                <p>
+                    We can add with <c>+</c>
+                </p>
+            </li>
+            <li>
+                <p>
+                    We can subtract with <c>-</c>
+                </p>
+            </li>
+            <li>
+                <p>
+                    We can multiply with <c>*</c>
+                </p>
+            </li>
+            <li>
+                <p>
+                    We can divide with <c>/</c>
+                </p>
+            </li>
+            <li>
+                <p>
+                    We can exponentiate with <c>^</c>
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <definition xml:id="def-list">
+        <statement>
+            <p>
+                Sometimes we want to store multiple items and reference them as a single object. There are 3 primary ways we can do this in base Python. 
+                <ul>
+                    <li>
+                        <p>
+                            <alert>Tuples:</alert> An ordered immutable list of objects. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <alert>List:</alert> An ordered, mutable list of objects. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            <alert>Dictionary:</alert> A defined mapping between a set of <alert>keys</alert> to a set of <alert>values</alert>.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </statement>
+    </definition>
+
+    <paragraphs>
+        <title>Logic Loops</title>
+        
+        <p>
+            There are 3 primary logic loops in Python. 
+            <ul>
+                <li>
+                    <p>
+                        <alert>If</alert> loops dispatch your program to different tasks based on a condition. The syntax is 
+                    </p>
+                    <program language="python">
+                        <code>
+                            if condition:
+                                # If the condition is met, this code will execute.
+                            elif other_condition:
+                                # If the other_condition is met, this code will execute.
+                            else:
+                                # If none of the conditions above are met, this code will execute. 
+                        </code>
+                    </program>
+                </li>
+
+                <li>
+                    <p>
+                        <alert>For</alert> loops repeat their body for each specified condition. The syntax is 
+                    </p>
+                    <program language="python">
+                        <code>
+                            for condition:
+                                # Do this.
+                        </code>
+                    </program>
+                </li>
+
+                <li>
+                    <p>
+                        <alert>While</alert> loops repeat until their specified condition is met. The syntax is 
+                    </p>
+                    <program language="python">
+                        <code>
+                            while condition:
+                                # Do this.
+                        </code>
+                    </program>
+                </li>
+            </ul>
+        </p>
+    </paragraphs>
+
+    <definition xml:id="def-py-function">
+        <statement>
+            <p>
+                In Python, a <alert>function</alert> is a resuable block of code that performs a pre-defined task when it is called. It may accept arguments from the user and it may return information. The syntax is
+            </p>
+            <program language="python">
+                <code>
+                    # This function requires the user to pass in args
+                    def my_function(args):
+                        # Executes this code
+                        rtn = ... # Suppose we want to return the variable rtn
+                        return rtn
+                </code>
+            </program>
+        </statement>
+    </definition>
+
+
+</section>

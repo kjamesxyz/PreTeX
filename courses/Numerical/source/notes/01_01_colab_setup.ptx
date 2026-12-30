@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="stats-notes-1-1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Setting up Google Colab</title>
+    
+    <objectives>
+        <introduction>
+            <p>
+                Students will be able to...
+            </p>
+        </introduction>
+        <ol>
+            <li><p> Run create and run a jupyter notebook in Google Colab. </p></li>
+        </ol>
+    </objectives>
+
+    <paragraphs>
+        <title>Getting Started</title>
+        
+        <p>
+            Steps for setting up Colab
+            <ol>
+                <li>
+                    <p>
+                        Navigate to <url href="colab.research.google.com"/>. 
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If you have a Google account already, sign in. Otherwise, you will need to make one.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Select the <q>New notebook</q> button at the top of the screen. 
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Rename the file by clicking its name at the top-left corner of the screen (it will default to <q>UntitledX.ipynb</q>) to <alert>.LastName_441_learning_python.ipynb</alert>. 
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Create a code block that prints <q>Hellow World!</q>. 
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Add a text block above this code that explains what your code block does. 
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+
+    </paragraphs>
+
+</section>
