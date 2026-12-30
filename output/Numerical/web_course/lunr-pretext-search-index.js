@@ -28,130 +28,76 @@ var ptx_lunr_docs = [
   "body": " Letter Grade Distribution    Letter Grade  Required Score    A  94-100%    A-  90-93%    B+  87-89%    B  84-86%    B-  80-83%    C+  77-79%    C  70-76%    D  60-69%    F  0-59%    "
 },
 {
-  "id": "num-act1",
+  "id": "num-hw1",
   "level": "1",
-  "url": "num-act1.html",
+  "url": "num-hw1.html",
   "type": "🏫 Activity",
   "number": "2.1",
-  "title": "Python Basics",
-  "body": " Python Basics   This assignment is due at the beginning of class on Tuesday, January 19 . It is graded based on completeness according to the rubric available on Canvas. It is open notes and collaboration with your group members is encouraged.  Create a Colab notebook called Lastname_441_act1.ipynb . Use this notebook for all code you write during this activity.     Create a variable with appropriate data type that records your name, age, height in ft. rounded to the tenths place, and whether or not you are a full time student. Then, use a formatted string to print each variable and its value.      You and your 3 friends have gone out to dinner. The total bill is $141.62. You decide to leave an 18% tip and then split the bill evenly. Use Python to compute your portion of the bill.      Create a list with 3 of your favorite snacks. Eat one of them by removing it from the list. Then add a new snack to replace it.      Ask 3 of your classmates for their favorite musical artist\/band. Create a dictionary that maps their first name to their answer.      Create a function that returns the absolute value of a number using an if statement.      Print the statement <CLASSMATE>'s favorite band is <BAND> using a for loop on the dictionary you created in problem 4.      Create a function that returns the factorial of a number using a while loop.      Use Python to calculate . How does it compare to how you would calculate it by hand (exactly)?    "
+  "title": "Homework 1",
+  "body": " Homework 1   This assignment is due at the beginning of class on Thursday, January 21 . Please record all written responses in the space provided. Create a Colab notebook called Lastname_441_hw1.ipynb . Use this notebook for all code you write during this activity. When you are finished with your assignment, please download this notebook as an .ipynb and submit it to the assignment on Canvas.     Create a variable with appropriate data type that records your name, age, height in ft. rounded to the tenths place, and whether or not you are a full time student. Then, use a formatted string to print each variable and its value.      You and your 3 friends have gone out to dinner. The total bill is $141.62. You decide to leave an 18% tip and then split the bill evenly. Use Python to compute your portion of the bill.      Create a list with 3 of your favorite snacks. Eat one of them by removing it from the list. Then add a new snack to replace it.      Ask 3 of your classmates for their favorite musical artist\/band. Create a dictionary that maps their first name to their answer.      Create a function that returns the absolute value of a number using an if statement.      Print the statement <CLASSMATE>'s favorite band is <BAND> using a for loop on the dictionary you created in problem 4.      Use numpy to create a random array of integers called . Then, do each of the following.     Print .      Print the 4th row of .      Print the 2nd column of .      Create another random array called . Then perform .     "
 },
 {
-  "id": "num-act1-3",
+  "id": "num-hw1-3",
   "level": "2",
-  "url": "num-act1.html#num-act1-3",
+  "url": "num-hw1.html#num-hw1-3",
   "type": "Worksheet Exercise",
   "number": "2.1.1",
   "title": "",
   "body": "  Create a variable with appropriate data type that records your name, age, height in ft. rounded to the tenths place, and whether or not you are a full time student. Then, use a formatted string to print each variable and its value.   "
 },
 {
-  "id": "num-act1-4",
+  "id": "num-hw1-4",
   "level": "2",
-  "url": "num-act1.html#num-act1-4",
+  "url": "num-hw1.html#num-hw1-4",
   "type": "Worksheet Exercise",
   "number": "2.1.2",
   "title": "",
   "body": "  You and your 3 friends have gone out to dinner. The total bill is $141.62. You decide to leave an 18% tip and then split the bill evenly. Use Python to compute your portion of the bill.   "
 },
 {
-  "id": "num-act1-5",
+  "id": "num-hw1-5",
   "level": "2",
-  "url": "num-act1.html#num-act1-5",
+  "url": "num-hw1.html#num-hw1-5",
   "type": "Worksheet Exercise",
   "number": "2.1.3",
   "title": "",
   "body": "  Create a list with 3 of your favorite snacks. Eat one of them by removing it from the list. Then add a new snack to replace it.   "
 },
 {
-  "id": "num-act1-6",
+  "id": "num-hw1-6",
   "level": "2",
-  "url": "num-act1.html#num-act1-6",
+  "url": "num-hw1.html#num-hw1-6",
   "type": "Worksheet Exercise",
   "number": "2.1.4",
   "title": "",
   "body": "  Ask 3 of your classmates for their favorite musical artist\/band. Create a dictionary that maps their first name to their answer.   "
 },
 {
-  "id": "num-act1-7",
+  "id": "num-hw1-7",
   "level": "2",
-  "url": "num-act1.html#num-act1-7",
+  "url": "num-hw1.html#num-hw1-7",
   "type": "Worksheet Exercise",
   "number": "2.1.5",
   "title": "",
   "body": "  Create a function that returns the absolute value of a number using an if statement.   "
 },
 {
-  "id": "num-act1-8",
+  "id": "num-hw1-8",
   "level": "2",
-  "url": "num-act1.html#num-act1-8",
+  "url": "num-hw1.html#num-hw1-8",
   "type": "Worksheet Exercise",
   "number": "2.1.6",
   "title": "",
   "body": "  Print the statement <CLASSMATE>'s favorite band is <BAND> using a for loop on the dictionary you created in problem 4.   "
 },
 {
-  "id": "num-act1-9",
+  "id": "num-hw1-9",
   "level": "2",
-  "url": "num-act1.html#num-act1-9",
+  "url": "num-hw1.html#num-hw1-9",
   "type": "Worksheet Exercise",
   "number": "2.1.7",
   "title": "",
-  "body": "  Create a function that returns the factorial of a number using a while loop.   "
-},
-{
-  "id": "num-act1-10",
-  "level": "2",
-  "url": "num-act1.html#num-act1-10",
-  "type": "Worksheet Exercise",
-  "number": "2.1.8",
-  "title": "",
-  "body": "  Use Python to calculate . How does it compare to how you would calculate it by hand (exactly)?   "
-},
-{
-  "id": "biostats-hw1",
-  "level": "1",
-  "url": "biostats-hw1.html",
-  "type": "🏫 Activity",
-  "number": "3.1",
-  "title": "📝 Homework 1",
-  "body": " 📝 Homework 1    Instructions: This assignment is due Wednesday, September 9 . Write solutions to the following problems in the space provided. If you need additional space, you may attach scratch work to the back of this sheet. Please be sure any additional work is clearly labeled with the question it corresponds to.     Consider the experiment of rolling a fair 6-sided die. Find three distinct events such that                           Of the 10,000 loans recorded in RStudio's loans data set, 1,495 loans were joint applications, 4,789 applicant had a mortgage, and 950 fell into both categories. Use this data to fill in the Venn Diagram below.   An empty Venn Diagram in a box.       \"Banglish\" is a colloquial term for Romaised Bengali. BANTEN is an open data set consisting of 14,000 Banglish-English sentence pairs used to train AI to translate Banglish to English. Identify the statistic measured from this sample. Then infer the population and parameter of interest for the study.      Consider the data set below     Sex  Sleep  Bedtime  Countries  Dread    1  Male  5  12-2  13  3    2  Female  7  10-12  7  2    3  Female  5.5  12-2  1  4       List all variables in this data set.      How many data points are there?      What is the sample size?     "
-},
-{
-  "id": "biostats-hw1-3",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-3",
-  "type": "Worksheet Exercise",
-  "number": "3.1.1",
-  "title": "",
-  "body": "  Consider the experiment of rolling a fair 6-sided die. Find three distinct events such that                        "
-},
-{
-  "id": "biostats-hw1-4",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-4",
-  "type": "Worksheet Exercise",
-  "number": "3.1.2",
-  "title": "",
-  "body": "  Of the 10,000 loans recorded in RStudio's loans data set, 1,495 loans were joint applications, 4,789 applicant had a mortgage, and 950 fell into both categories. Use this data to fill in the Venn Diagram below.   An empty Venn Diagram in a box.    "
-},
-{
-  "id": "biostats-hw1-5",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-5",
-  "type": "Worksheet Exercise",
-  "number": "3.1.3",
-  "title": "",
-  "body": "  \"Banglish\" is a colloquial term for Romaised Bengali. BANTEN is an open data set consisting of 14,000 Banglish-English sentence pairs used to train AI to translate Banglish to English. Identify the statistic measured from this sample. Then infer the population and parameter of interest for the study.   "
-},
-{
-  "id": "biostats-hw1-6",
-  "level": "2",
-  "url": "biostats-hw1.html#biostats-hw1-6",
-  "type": "Worksheet Exercise",
-  "number": "3.1.4",
-  "title": "",
-  "body": "  Consider the data set below     Sex  Sleep  Bedtime  Countries  Dread    1  Male  5  12-2  13  3    2  Female  7  10-12  7  2    3  Female  5.5  12-2  1  4       List all variables in this data set.      How many data points are there?      What is the sample size?    "
+  "body": "  Use numpy to create a random array of integers called . Then, do each of the following.     Print .      Print the 4th row of .      Print the 2nd column of .      Create another random array called . Then perform .    "
 }
 ]
 
