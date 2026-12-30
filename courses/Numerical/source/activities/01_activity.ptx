@@ -14,7 +14,7 @@
     <exercise>
         <statement>
             <p>
-                Create a variable with appropriate data type that records your name, age, height (in in.) and whether or not you are a full time student. Then, use a formatted string to print each variable and its value. 
+                Create a variable with appropriate data type that records your name, age, height in ft. rounded to the tenths place, and whether or not you are a full time student. Then, use a formatted string to print each variable and its value. 
             </p>
         </statement>
     </exercise>
